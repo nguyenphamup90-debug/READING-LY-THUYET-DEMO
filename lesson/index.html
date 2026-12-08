@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bài mẫu IELTS Reading</title>
+<meta name="claude:search" content="Bài giảng lý thuyết IELTS Reading mẫu có tương tác, dạng True/False/Not Given trình độ B1, chủ đề ô nhiễm không khí. Người học đọc lý thuyết, xem ví dụ mẫu, tự làm câu hỏi và nhận phản hồi, bài đọc nằm bên cạnh và tô sáng câu bằng chứng. Giao diện nhẹ theo màu thương hiệu xanh ngọc và navy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, calm classroom tool for teen learners
+   IDEA: an open workbook: lesson pages on the left, the reading passage clipped beside it
+   PICTURE: the lesson itself with live checkpoints; passage panel lights up the evidence sentence
+   COLOUR and TYPE: brand cyan #4ABEA7, navy #294563, yellow #F3CB29 highlight, pink #FFA3CD for traps; Nunito Sans + Quicksand
+   LAYOUT: cyan header band with lesson meta, then two columns (lesson | sticky passage), stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#F5F5F5,#1D1E21);--card:light-dark(#fff,#2A2B30);--ink:light-dark(#1D1E21,#F5F5F5);--body:light-dark(#4F4D59,#D1D3D5);--mute:light-dark(#63636B,#A9A8B4);--line:light-dark(#D1D3D5,#3E3F46);--soft:light-dark(#F5F5F5,#24252A);--cy:#4ABEA7;--navy:light-dark(#294563,#9CC3EA);--yl:#F3CB29;--pink:#FFA3CD}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.65 Quicksand,system-ui,sans-serif;font-weight:500;overflow-x:clip}
+h1,h2,h3,.nun,button{font-family:'Nunito Sans',system-ui,sans-serif}
+.band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:light-dark(#F4FBF9,#1f2a28);color:var(--ink);border-bottom:1px solid var(--line)}
+.top h1{font-size:clamp(26px,3.4vw,38px);line-height:1.12;margin:8px 0 6px;font-weight:700;color:var(--navy);text-wrap:balance}
+.top .sub{font-size:17px;margin:0 0 16px;max-width:70ch}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:var(--card);border:1px solid var(--line);color:var(--navy);border-radius:999px;padding:3px 12px;font:600 13px 'Nunito Sans',sans-serif}
+.prog{margin-top:18px;display:flex;align-items:center;gap:12px;max-width:520px}
+.prog .tr{flex:1;height:6px;border-radius:99px;background:var(--line);overflow:hidden}
+.prog .fl{height:100%;width:0;background:var(--cy);transition:width .4s}
+.prog span{font:600 14px 'Nunito Sans',sans-serif;white-space:nowrap;color:var(--mute)}
+</style>
+<header class="band top">
+ <div class="wrap">
+  <div class="pills" id="pills"></div>
+  <h1 id="title">Hướng dẫn làm bài</h1>
+  <p class="sub" id="sub"></p>
+  <div class="prog"><div class="tr"><div class="fl" id="fl"></div></div><span id="pt">0/5 câu</span></div>
+ </div>
+</header>
+
+<style>
+.cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:24px;align-items:start}
+.paper{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,32px)}
+.side{position:sticky;top:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;max-height:calc(100vh - 32px);overflow:auto}
+.side h2{font-size:20px;margin:0 0 4px;color:var(--navy)}
+.side .wc{font-size:13px;color:var(--mute);margin:0 0 12px}
+.side p{margin:0 0 12px;font-size:15.5px;color:var(--ink)}
+.side b.pl{font:800 15px 'Nunito Sans',sans-serif;color:var(--cy);margin-right:4px}
+.ev{transition:background .3s}
+.ev.on{background:rgba(243,203,41,.32);border-radius:4px;box-shadow:0 0 0 2px rgba(243,203,41,.32)}
+@media(max-width:860px){.cols{grid-template-columns:1fr}.side{position:static;max-height:none;order:-1}}
+</style>
+<main class="band" style="padding-top:28px">
+ <div class="wrap cols">
+  <article class="paper"><div class="lesson" id="lesson"></div></article>
+  <aside class="side" id="side" aria-label="Bài đọc"></aside>
+ </div>
+</main>
+
+<style>
+.lesson{color:var(--body);line-height:1.7}
+.lesson h2{font:700 20px/1.3 'Nunito Sans',sans-serif;color:var(--navy);margin:36px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.lesson h2::before{content:'';display:inline-block;width:6px;height:18px;border-radius:3px;background:var(--cy);margin-right:10px;vertical-align:-2px}
+.lesson h2:first-child{margin-top:0}
+.lesson p{margin:0 0 12px}
+.lesson strong{font-family:'Nunito Sans',sans-serif;font-weight:700;color:var(--navy)}
+.lesson em{font-style:italic;color:var(--ink)}
+.lesson ul{margin:0 0 14px;padding-left:22px}.lesson ul>li{margin:6px 0}.lesson ul>li::marker{color:var(--cy)}
+.lesson ol{list-style:none;counter-reset:s;padding:0;margin:0 0 14px}
+.lesson ol>li{counter-increment:s;position:relative;padding-left:34px;margin:10px 0}
+.lesson ol>li::before{content:counter(s);position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:light-dark(#EAF7F4,#1f3530);color:light-dark(#2E8F7C,#4ABEA7);font:700 12px/22px 'Nunito Sans',sans-serif;text-align:center}
+.lesson blockquote{margin:14px 0;padding:10px 14px;border-left:3px solid var(--line);border-radius:0 10px 10px 0;background:light-dark(#FAFAFA,#26272c);color:var(--body)}
+.lesson blockquote p{margin:0}
+.lesson blockquote.ghi-nho{border-color:var(--yl);background:light-dark(#FFFCF0,#2c2a20)}
+.lesson blockquote.meo{border-color:var(--cy);background:light-dark(#F4FBF9,#1f2a28)}
+.lesson blockquote.bay{border-color:var(--pink);background:light-dark(#FFF7FB,#2e2429)}
+.lesson blockquote.vi-du{border-color:var(--navy);background:light-dark(#F5F8FB,#22272e)}
+.lesson blockquote.ghi-nho strong:first-child{color:light-dark(#9A7A00,#F3CB29)}
+.lesson blockquote.meo strong:first-child{color:light-dark(#2E8F7C,#4ABEA7)}
+.lesson blockquote.bay strong:first-child{color:light-dark(#C2477F,#FFA3CD)}
+.tw{overflow-x:auto;margin:8px 0 16px}
+.lesson table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:720px}
+.lesson th{background:light-dark(#F4FBF9,#1f2a28);color:var(--navy);font:700 13px 'Nunito Sans',sans-serif;text-align:left;padding:8px 10px;border-bottom:2px solid var(--cy)}
+.lesson td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.lesson td:nth-child(2){color:var(--mute);white-space:nowrap}
+.lesson td:nth-child(3){font:600 12.5px 'Nunito Sans',sans-serif;color:light-dark(#2E8F7C,#4ABEA7);white-space:nowrap}
+</style>
+
+<style>
+.ck{margin:18px 0;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card)}
+.ck.done{border-color:var(--cy)}
+.ck .hd{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.ck .tg{font:600 12px 'Nunito Sans',sans-serif;border-radius:6px;padding:2px 8px;color:var(--navy);background:light-dark(#F4FBF9,#1f2a28)}
+.ck .ins{font-weight:700;color:var(--ink);margin:0 0 8px}
+.ck .st{font-style:italic;color:var(--ink);background:var(--soft);border-radius:10px;padding:10px 12px;margin:0 0 12px}
+.ck .ops{display:grid;gap:8px}
+.op{text-align:left;font:600 15px Quicksand,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-height:44px;cursor:pointer}
+.op:hover{border-color:var(--cy)}.op:focus-visible,.lk:focus-visible{outline:3px solid var(--yl);outline-offset:2px}
+.op.ok{border-color:var(--cy);background:light-dark(#E4F5F1,#1f3530)}
+.op.no{border-color:var(--pink);background:light-dark(#FFEAF3,#3b2630)}
+.fb{margin-top:10px;border-radius:12px;padding:10px 14px;font-size:15px;color:var(--ink)}
+.fb.ok{background:light-dark(#E4F5F1,#1f3530)}.fb.no{background:light-dark(#FFEAF3,#3b2630)}
+.fb em{font-style:italic}
+.lk{border:0;background:none;color:var(--navy);font:700 14px 'Nunito Sans',sans-serif;cursor:pointer;padding:8px 0;min-height:36px;text-decoration:underline}
+.hint{font-size:14.5px;color:var(--mute);margin-top:4px}
+</style>
+
+
+
+<script id="data" type="application/json">{"level": "B1", "questionType": "QT03", "questionTypeName": "True / False / Not Given", "microSkills": ["MS02", "MS03", "MS04", "MS12"], "mainTopic": "B1-T02 Pollution", "subTopic": "air pollution in cities", "topicSource": "list", "worldKnowledgeNote": "Ô nhiễm không khí là chủ đề quen thuộc qua tin tức và đời sống ở các thành phố lớn; ví dụ ở Paris và Seoul đều được mô tả đủ trong bài nên không cần kiến thức nền.", "workedExampleCount": 1, "demoPassage": {"title": "Cleaner Air for Busy Cities", "wordCount": 215, "text": "A. Air pollution is a serious problem in many large cities around the world. Most of it comes from cars, motorbikes and factories. When people breathe dirty air every day, they can develop problems with their lungs and heart. Children and older people are usually affected the most.\n\nB. Some cities have found simple ways to reduce pollution. In Paris, cars are not allowed in the city centre on the first Sunday of every month. On these days, the streets are full of people who walk and cycle instead. In Seoul, the government turned a busy road into a long park with a small river, and the air around it became cleaner.\n\nC. Trees can also help. They take in harmful gases and give out fresh oxygen. For this reason, many cities are planting more trees along their streets. However, experts say that trees alone cannot solve the problem. They believe cities also need better buses and trains so that fewer people drive.\n\nD. Technology is another useful tool. In some Asian cities, people can check the air quality on their phones before they go outside. If the air is bad, they may decide to wear a mask or stay indoors. Scientists hope that this information will encourage people to change their habits and choose cleaner ways to travel."}, "theoryMarkdown": "## Mô tả dạng bài\n\nBạn đọc một số **câu nhận định** (statements) và so sánh từng câu với thông tin trong bài đọc. Mỗi câu chọn một trong ba đáp án:\n\n- **TRUE**: câu nhận định có cùng ý với bài đọc.\n- **FALSE**: câu nhận định trái ngược với bài đọc.\n- **NOT GIVEN**: bài đọc không có thông tin để biết đúng hay sai.\n\nDạng bài này kiểm tra 4 kỹ năng: tìm nhanh thông tin (scanning), nhận ra cách diễn đạt khác cùng nghĩa (paraphrase), hiểu đúng nghĩa chi tiết của câu, và để ý các từ chỉ mức độ như *some, most, every*.\n\n> **Ghi nhớ:** Câu hỏi đi theo **thứ tự của bài đọc**. Đáp án câu 2 luôn nằm sau đáp án câu 1.\n\n[[CHECK:c1]]\n\n## Các bước làm bài\n\n1. **Đọc câu nhận định và gạch chân từ khóa.** Ưu tiên tên riêng, con số, ngày tháng, vì đây là những từ ít bị đổi trong bài. Ví dụ với câu *Cars are banned from central Paris*, từ khóa dễ tìm nhất là **Paris**.\n2. **Scan bài đọc để tìm đúng câu chứa thông tin.** Tìm từ khóa hoặc từ đồng nghĩa của nó. Ví dụ *Paris* nằm ở đoạn B: *In Paris, cars are not allowed in the city centre...*\n3. **So sánh từng phần của hai câu.** Nhận ra paraphrase: *not allowed* = *banned*, *city centre* = *central*. Sau đó kiểm tra từ chỉ số lượng, tần suất, thời gian.\n4. **Chọn đáp án.** Cùng ý thì TRUE, trái ý thì FALSE, bài không nói tới thì NOT GIVEN.\n\n> **Mẹo:** Đừng đọc hết bài trước. Đọc câu nhận định trước, rồi mới scan bài để tìm thông tin.\n\n[[CHECK:c2]]\n\n## Ví dụ mẫu\n\nCâu nhận định: *Children are among the groups most harmed by dirty air.*\n\n**Bước 1** Từ khóa là **children** và **dirty air**. Ý chính của câu: trẻ em thuộc nhóm bị hại nhiều nhất.\n\n**Bước 2** Scan tìm *children*: từ này nằm ở cuối đoạn A.\n\n**Bước 3** So sánh câu trong bài: *Children and older people are usually affected the most.* Ta thấy *affected the most* = *most harmed*, và *children and older people* nghĩa là trẻ em là một trong các nhóm đó (*among the groups*). Ý của hai câu khớp nhau.\n\n**Bước 4** Hai câu cùng ý nên chọn **TRUE**.\n\n> **Ghi nhớ:** Đáp án **TRUE** vì *Children and older people are usually affected the most* có cùng ý với *Children are among the groups most harmed by dirty air.*\n\n## Vận dụng ngay\n\nGiờ bạn tự làm 2 câu tiếp theo với **đúng 4 bước** vừa học. Đọc bài ở khung bên cạnh và chọn đáp án.\n\n[[CHECK:c3]]\n\n[[CHECK:c4]]\n\n## Lỗi thường gặp\n\n- **Dùng kiến thức của mình.** Ví dụ câu *Seoul built the park to attract more tourists* nghe có vẻ hợp lý, nhưng bài không nói lý do này. Cách sửa: chỉ dựa vào bài đọc, nên đáp án là NOT GIVEN.\n- **Bỏ qua từ chỉ mức độ.** Bài nói *many large cities*, câu hỏi nói *all large cities*. Cách sửa: luôn khoanh các từ như **some, many, most, all, only**.\n- **Thấy từ giống hệt là chọn TRUE.** Nhiều bạn hay dò từ giống y nhau rồi chọn ngay. Cách sửa: đọc cả câu, vì câu có thể dùng cùng từ nhưng ý ngược lại.\n- **Nhầm FALSE với NOT GIVEN.** FALSE là bài nói **điều ngược lại**. NOT GIVEN là bài **không nói tới**.\n\n> **Bẫy:** Câu có từ *not, no, never, only* trong bài rất hay là chỗ ra đáp án FALSE.\n\n[[CHECK:c5]]\n\n## Từ vựng cần nhớ\n\n| Từ vựng | IPA | Từ loại | English definition | Nghĩa tiếng Việt | Ví dụ |\n| --- | --- | --- | --- | --- | --- |\n| **pollution** | /pəˈluːʃn/ | n. (U) | dirty or harmful things in the air, water or land | sự ô nhiễm | The **pollution** from the factory made the river black. (Ô nhiễm từ nhà máy làm dòng sông đen kịt.) |\n| **breathe** | /briːð/ | v. | to take air into your body and let it out | thở, hít thở | Open the window so we can **breathe** fresh air. (Mở cửa sổ để chúng ta hít thở không khí trong lành.) |\n| **affect** | /əˈfekt/ | v. | to change or influence someone or something | ảnh hưởng đến – khác với: effect (n.) là danh từ, nghĩa là sự ảnh hưởng | Heavy rain can **affect** the traffic in the city. (Mưa lớn có thể ảnh hưởng đến giao thông thành phố.) |\n| **reduce** | /rɪˈdjuːs/ | v. | to make something smaller or less | giảm, làm giảm | We can **reduce** waste by using fewer plastic bags. (Chúng ta có thể giảm rác thải bằng cách dùng ít túi ni-lông hơn.) |\n| **harmful** | /ˈhɑːmfl/ | adj. | able to hurt people or damage things | có hại | Smoking is **harmful** to your health. (Hút thuốc có hại cho sức khỏe.) |\n| **air quality** | /eə ˈkwɒləti/ | phr. | how clean or dirty the air is | chất lượng không khí | The **air quality** is bad today, so wear a mask. (Hôm nay chất lượng không khí kém, hãy đeo khẩu trang.) |\n| **encourage** | /ɪnˈkʌrɪdʒ/ | v. | to make someone want to do something | khuyến khích | My teacher **encourages** us to read English books. (Thầy khuyến khích chúng tôi đọc sách tiếng Anh.) |\n| **habit** | /ˈhæbɪt/ | n. (C) | something you do often, usually without thinking | thói quen | Drinking water every morning is a good **habit**. (Uống nước mỗi sáng là một thói quen tốt.) |\n\n> **Mẹo:** Các cặp paraphrase trong bài này: *not allowed* = *banned*, *affected the most* = *most harmed*, *dirty air* = *air pollution*.\n\n## Lưu ý\n\n- Dành khoảng **1 phút cho mỗi câu**. Nếu không tìm thấy thông tin sau 1 phút, chọn NOT GIVEN tạm rồi làm câu tiếp.\n- Viết đúng **TRUE / FALSE / NOT GIVEN**. Không viết YES / NO, vì đó là đáp án của dạng câu hỏi khác.\n- Nếu bài thi cho phép, viết **T / F / NG** cũng được, nhưng phải đọc kỹ yêu cầu đề.\n- Nếu bạn còn chậm nhận ra từ đồng nghĩa, mỗi lần đọc bài hãy ghi lại 2 cặp từ đồng nghĩa vào sổ.", "vocabulary": [{"word": "pollution", "ipa": "/pəˈluːʃn/", "partOfSpeech": "n. (U)", "definitionEn": "dirty or harmful things in the air, water or land", "meaningVi": "sự ô nhiễm", "exampleEn": "The pollution from the factory made the river black.", "exampleVi": "Ô nhiễm từ nhà máy làm dòng sông đen kịt.", "paraphrases": ["dirty air", "contamination"]}, {"word": "breathe", "ipa": "/briːð/", "partOfSpeech": "v.", "definitionEn": "to take air into your body and let it out", "meaningVi": "thở, hít thở", "exampleEn": "Open the window so we can breathe fresh air.", "exampleVi": "Mở cửa sổ để chúng ta hít thở không khí trong lành.", "paraphrases": ["inhale"]}, {"word": "affect", "ipa": "/əˈfekt/", "partOfSpeech": "v.", "definitionEn": "to change or influence someone or something", "meaningVi": "ảnh hưởng đến – khác với: effect (n.) là danh từ, nghĩa là sự ảnh hưởng", "exampleEn": "Heavy rain can affect the traffic in the city.", "exampleVi": "Mưa lớn có thể ảnh hưởng đến giao thông thành phố.", "paraphrases": ["harm", "have an impact on"]}, {"word": "reduce", "ipa": "/rɪˈdjuːs/", "partOfSpeech": "v.", "definitionEn": "to make something smaller or less", "meaningVi": "giảm, làm giảm", "exampleEn": "We can reduce waste by using fewer plastic bags.", "exampleVi": "Chúng ta có thể giảm rác thải bằng cách dùng ít túi ni-lông hơn.", "paraphrases": ["cut", "lower"]}, {"word": "harmful", "ipa": "/ˈhɑːmfl/", "partOfSpeech": "adj.", "definitionEn": "able to hurt people or damage things", "meaningVi": "có hại", "exampleEn": "Smoking is harmful to your health.", "exampleVi": "Hút thuốc có hại cho sức khỏe.", "paraphrases": ["dangerous", "bad for"]}, {"word": "air quality", "ipa": "/eə ˈkwɒləti/", "partOfSpeech": "phr.", "definitionEn": "how clean or dirty the air is", "meaningVi": "chất lượng không khí", "exampleEn": "The air quality is bad today, so wear a mask.", "exampleVi": "Hôm nay chất lượng không khí kém, hãy đeo khẩu trang.", "paraphrases": ["how clean the air is"]}, {"word": "encourage", "ipa": "/ɪnˈkʌrɪdʒ/", "partOfSpeech": "v.", "definitionEn": "to make someone want to do something", "meaningVi": "khuyến khích", "exampleEn": "My teacher encourages us to read English books.", "exampleVi": "Thầy khuyến khích chúng tôi đọc sách tiếng Anh.", "paraphrases": ["persuade", "motivate"]}, {"word": "habit", "ipa": "/ˈhæbɪt/", "partOfSpeech": "n. (C)", "definitionEn": "something you do often, usually without thinking", "meaningVi": "thói quen", "exampleEn": "Drinking water every morning is a good habit.", "exampleVi": "Uống nước mỗi sáng là một thói quen tốt.", "paraphrases": ["routine"]}], "checkpoints": [{"id": "c1", "bloom": "Remember", "microSkill": "MS04", "format": "mcq", "instructionVi": "Chọn đáp án đúng cho tình huống sau.", "stimulus": "The passage does not say anything about the statement.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "NOT GIVEN", "optionFeedbackVi": ["Chưa đúng. TRUE chỉ dùng khi bài đọc có thông tin cùng ý với câu nhận định.", "Chưa đúng. FALSE dùng khi bài đọc nói điều ngược lại, tức là bài vẫn có thông tin.", "Đúng rồi! Bài không có thông tin nên đáp án là NOT GIVEN."], "evidence": "", "hintVi": "Bài đọc không có thông tin thì không thể biết câu đúng hay sai."}, {"id": "c2", "bloom": "Understand", "microSkill": "MS03", "format": "mcq", "instructionVi": "Câu nào có cùng nghĩa với câu trong bài đọc?", "stimulus": "Most of it comes from cars, motorbikes and factories.", "options": ["Cars, motorbikes and factories cause the largest part of the pollution.", "Cars, motorbikes and factories cause all of the pollution.", "Only factories make the air dirty."], "answer": "Cars, motorbikes and factories cause the largest part of the pollution.", "optionFeedbackVi": ["Đúng rồi! *Most of it* = *the largest part*, *comes from* = *cause*.", "Chưa đúng. *Most* là phần lớn, không phải *all* (tất cả).", "Chưa đúng. Bài nói cả xe hơi và xe máy, không chỉ nhà máy."], "evidence": "Most of it comes from cars, motorbikes and factories.", "hintVi": "Để ý từ Most: nghĩa là phần lớn hay tất cả?"}, {"id": "c3", "bloom": "Apply", "microSkill": "MS12", "format": "true_false", "instructionVi": "Câu nhận định sau là TRUE, FALSE hay NOT GIVEN? Dùng bước 1: tìm từ khóa dễ scan nhất.", "stimulus": "Cars are banned from central Paris every Sunday.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "FALSE", "optionFeedbackVi": ["Chưa đúng. *not allowed* = *banned* là khớp, nhưng bạn đã bỏ qua thời gian: bài nói chỉ ngày Chủ nhật đầu tiên của tháng.", "Đúng rồi! Bài viết: *on the first Sunday of every month*, chứ không phải *every Sunday*. Hai câu trái ý nhau.", "Chưa đúng. Bài có nói về việc cấm xe ở Paris, nên có thông tin để so sánh."], "evidence": "In Paris, cars are not allowed in the city centre on the first Sunday of every month.", "hintVi": "Tìm từ Paris trong đoạn B, rồi so sánh kỹ phần nói về thời gian."}, {"id": "c4", "bloom": "Apply", "microSkill": "MS04", "format": "true_false", "instructionVi": "Câu nhận định sau là TRUE, FALSE hay NOT GIVEN?", "stimulus": "Planting trees is the cheapest way for cities to clean the air.", "options": ["TRUE", "FALSE", "NOT GIVEN"], "answer": "NOT GIVEN", "optionFeedbackVi": ["Chưa đúng. Bài nói cây xanh có ích, nhưng không hề nói đó là cách rẻ nhất.", "Chưa đúng. Bài không nói trồng cây đắt hay rẻ, nên không có thông tin trái ngược.", "Đúng rồi! Đoạn C nói cây xanh giúp làm sạch không khí, nhưng không có thông tin nào về chi phí. Câu này nghe hợp lý theo hiểu biết thông thường, nhưng bài không nói tới."], "evidence": "Trees can also help.", "hintVi": "Làm đủ 4 bước. Bài có nói gì về chi phí (cheap, cost, money) không?"}, {"id": "c5", "bloom": "Analyze", "microSkill": "MS03", "format": "mcq", "instructionVi": "Một bạn chọn NOT GIVEN cho câu dưới đây. Phân tích nào đúng?", "stimulus": "Experts think trees are enough to solve air pollution.", "options": ["Bạn ấy đúng: bài không nói cây xanh có đủ hay không.", "Bạn ấy sai: đáp án là FALSE vì bài nói trees alone cannot solve the problem.", "Bạn ấy sai: đáp án là TRUE vì bài nói trees can also help."], "answer": "Bạn ấy sai: đáp án là FALSE vì bài nói trees alone cannot solve the problem.", "optionFeedbackVi": ["Chưa đúng. Bài có nói rõ: chỉ cây xanh thôi thì không giải quyết được, tức là có thông tin.", "Đúng rồi! *trees alone cannot solve* trái ý với *trees are enough to solve*. Bài nói điều ngược lại, nên là FALSE chứ không phải NOT GIVEN.", "Chưa đúng. Cây xanh có ích không có nghĩa là cây xanh đủ để giải quyết vấn đề."], "evidence": "However, experts say that trees alone cannot solve the problem.", "hintVi": "Tìm từ experts ở đoạn C. Bài nói cùng ý, ngược ý hay không nói?"}]}</script>
+<script>
+{
+const L=JSON.parse(document.getElementById('data').textContent);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const inl=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');
+const BL={Remember:'#FFA3CD',Understand:'#F3CB29',Apply:'#11DFEF',Analyze:'#4ABEA7',Evaluate:'#9CC3EA',Create:'#D1D3D5'};
+const CMAP={'Ghi nhớ:':'ghi-nho','Mẹo:':'meo','Bẫy:':'bay','Ví dụ:':'vi-du'};
+const CK=Object.fromEntries(L.checkpoints.map(c=>[c.id,c]));
+
+document.getElementById('title').textContent='Hướng dẫn làm bài: '+L.questionTypeName;
+const topicName=L.mainTopic.replace(/^[A-C][12]-T\d+\s*/,'');
+document.getElementById('sub').textContent='Chủ đề bài đọc: '+L.subTopic;
+document.getElementById('pills').innerHTML=[`Trình độ ${L.level}`,topicName,`${L.checkpoints.length} câu luyện tập`].map(x=>`<span class="pill">${esc(x)}</span>`).join('');
+
+function md(src){
+ const lines=src.split('\n');let out='',i=0;
+ while(i<lines.length){
+  const l=lines[i];
+  if(!l.trim()){i++;continue}
+  let m;
+  if(m=l.match(/^\[\[CHECK:(\w+)\]\]$/)){out+=`<div class="ckslot" data-id="${esc(m[1])}"></div>`;i++;continue}
+  if(l.startsWith('## ')){out+=`<h2>${inl(l.slice(3))}</h2>`;i++;continue}
+  if(l.startsWith('> ')){const t=l.slice(2);const lab=(t.match(/^\*\*(.+?)\*\*/)||[])[1]||'';out+=`<blockquote class="${CMAP[lab]||''}"><p>${inl(t)}</p></blockquote>`;i++;continue}
+  if(l.startsWith('|')){const rows=[];while(i<lines.length&&lines[i].startsWith('|')){rows.push(lines[i]);i++}
+   const cells=r=>r.replace(/^\||\|$/g,'').split('|').map(c=>c.trim());
+   const h=cells(rows[0]);const body=rows.slice(2).map(cells);
+   out+=`<div class="tw"><table><thead><tr>${h.map(c=>`<th>${inl(c)}</th>`).join('')}</tr></thead><tbody>${body.map(r=>`<tr>${r.map(c=>`<td>${inl(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;continue}
+  if(/^\d+\. /.test(l)){let it='';while(i<lines.length&&/^\d+\. /.test(lines[i])){it+=`<li>${inl(lines[i].replace(/^\d+\. /,''))}</li>`;i++}out+=`<ol>${it}</ol>`;continue}
+  if(l.startsWith('- ')){let it='';while(i<lines.length&&lines[i].startsWith('- ')){it+=`<li>${inl(lines[i].slice(2))}</li>`;i++}out+=`<ul>${it}</ul>`;continue}
+  let p=[];while(i<lines.length&&lines[i].trim()&&!/^(## |> |\||\d+\. |- |\[\[CHECK)/.test(lines[i])){p.push(lines[i]);i++}
+  out+=`<p>${inl(p.join(' '))}</p>`;
+ }
+ return out;
+}
+const lesson=document.getElementById('lesson');
+lesson.innerHTML=md(L.theoryMarkdown);
+
+const side=document.getElementById('side');
+const paras=L.demoPassage.text.split(/\n\n+/);
+side.innerHTML=`<h2>${esc(L.demoPassage.title)}</h2><p class="wc">Bài đọc · ${L.demoPassage.wordCount} từ</p>`+paras.map(p=>{const m=p.match(/^([A-Z])\. ([\s\S]*)$/);const body=m?m[2]:p;
+ const sents=body.match(/[^.!?]+[.!?]+/g)||[body];
+ return `<p>${m?`<b class="pl">${m[1]}</b>`:''}${sents.map(s=>`<span class="ev">${esc(s.trim())}</span>`).join(' ')}</p>`}).join('');
+function light(ev){side.querySelectorAll('.ev.on').forEach(e=>e.classList.remove('on'));if(!ev)return;
+ const hit=[...side.querySelectorAll('.ev')].find(e=>e.textContent.trim()===ev.trim()||ev.includes(e.textContent.trim()));
+ if(hit){hit.classList.add('on');hit.scrollIntoView({block:'nearest',behavior:'smooth'})}}
+
+const state={};
+function prog(){const n=Object.keys(state).length,t=L.checkpoints.length;
+ document.getElementById('fl').style.width=(n/t*100)+'%';
+ const ok=Object.values(state).filter(Boolean).length;
+ document.getElementById('pt').textContent=`${n}/${t} câu · đúng ${ok}`;}
+const FMT={mcq:'Trắc nghiệm',true_false:'True / False / Not Given'};
+let qn=0;
+for(const slot of lesson.querySelectorAll('.ckslot')){
+ const c=CK[slot.dataset.id];if(!c)continue;qn++;
+ slot.className='ck';slot.id='ck-'+c.id;
+ slot.innerHTML=`<div class="hd"><span class="tg">Câu ${qn}</span><span class="tg">${esc(FMT[c.format]||c.format)}</span></div>
+ <p class="ins">${inl(c.instructionVi)}</p><p class="st">${esc(c.stimulus)}</p>
+ <div class="ops">${c.options.map((o,k)=>`<button class="op" data-k="${k}">${esc(o)}</button>`).join('')}</div>
+ <div class="fbw"></div><button class="lk hb">Xem gợi ý</button><div class="hint" hidden>${inl(c.hintVi)}</div>`;
+ slot.querySelector('.hb').addEventListener('click',e=>{const h=slot.querySelector('.hint');h.hidden=!h.hidden;e.target.textContent=h.hidden?'Xem gợi ý':'Ẩn gợi ý'});
+ slot.querySelector('.ops').addEventListener('click',e=>{const b=e.target.closest('.op');if(!b)return;
+  const k=+b.dataset.k,ok=c.options[k]===c.answer;
+  slot.querySelectorAll('.op').forEach(x=>x.classList.remove('ok','no'));
+  b.classList.add(ok?'ok':'no');
+  if(!(c.id in state))state[c.id]=ok;
+  slot.classList.add('done');
+  slot.querySelector('.fbw').innerHTML=`<div class="fb ${ok?'ok':'no'}">${inl(c.optionFeedbackVi[k])}${c.evidence&&ok?`<br><b class="nun">Bằng chứng:</b> <em>${esc(c.evidence)}</em>`:''}</div>${ok?'':'<button class="lk again">Chọn lại</button>'}`;
+  if(ok)light(c.evidence);
+  const ag=slot.querySelector('.again');if(ag)ag.addEventListener('click',()=>{slot.querySelectorAll('.op').forEach(x=>x.classList.remove('ok','no'));slot.querySelector('.fbw').innerHTML=''});
+  prog();
+ });
+}
+prog();
+
+
+}
+</script>
+</body>
+</html>

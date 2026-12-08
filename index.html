@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IELTS Reading Lesson Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cy:#4ABEA7;--navy:#294563;--yl:#F3CB29;--pink:#FFA3CD;--ink:#1D1E21;--body:#4F4D59;--soft:#F5F5F5;--line:#D1D3D5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--soft);color:var(--body);font:16px/1.6 Quicksand,system-ui,sans-serif;font-weight:500}
+h1,h2,a.card b{font-family:'Nunito Sans',system-ui,sans-serif}
+.top{background:var(--cy);color:#fff;padding:clamp(32px,6vw,72px) max(5vw,16px)}
+.top h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:800}
+.top p{max-width:62ch;margin:0;font-size:18px}
+.wrap{max-width:1100px;margin:0 auto}
+main{padding:32px max(5vw,16px) 56px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+a.card{display:block;background:#fff;border:1px solid var(--line);border-top:8px solid var(--c);border-radius:18px;padding:22px;color:var(--body);text-decoration:none}
+a.card:hover,a.card:focus-visible{outline:3px solid var(--yl);outline-offset:2px}
+a.card b{display:block;font-size:21px;color:var(--navy);margin-bottom:6px}
+h2{color:var(--navy);font-size:22px;margin:40px 0 12px}
+ul.files{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+ul.files a{display:flex;justify-content:space-between;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;color:var(--navy);font-weight:700;text-decoration:none}
+ul.files span{color:var(--body);font-weight:500;font-size:14px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+ <h1>IELTS Reading Lesson Kit</h1>
+ <p>Bộ prompt tạo bài lý thuyết IELTS Reading có tương tác theo Bloom, kho chủ đề theo 6 level và bài giảng mẫu theo bộ nhận diện InterGreat.</p>
+</div></header>
+<main><div class="wrap">
+ <div class="grid">
+  <a class="card" href="/lesson" style="--c:#4ABEA7"><b>Bài giảng mẫu B1</b>True / False / Not Given, chủ đề ô nhiễm không khí. Bấm thử 5 câu tương tác.</a>
+  <a class="card" href="/topics" style="--c:#294563"><b>Kho chủ đề và prompt</b>180 chủ đề chính, 900 sub-topic theo level A1–C2, kèm prompt tạo bài đầy đủ.</a>
+ </div>
+ <h2>Tải file</h2>
+ <ul class="files">
+  <li><a href="/files/IELTS_Reading_Lesson_Prompt.txt" download>IELTS_Reading_Lesson_Prompt.txt <span>Prompt tạo bài</span></a></li>
+  <li><a href="/files/IELTS_Reading_Topic_List.txt" download>IELTS_Reading_Topic_List.txt <span>Danh sách chủ đề để chèn vào {{levelTopics}}</span></a></li>
+  <li><a href="/files/IELTS_Reading_Topic_Bank.json" download>IELTS_Reading_Topic_Bank.json <span>Kho chủ đề dạng JSON cho app</span></a></li>
+  <li><a href="/files/IELTS_Reading_Sample_Lesson_B1.json" download>IELTS_Reading_Sample_Lesson_B1.json <span>JSON bài mẫu</span></a></li>
+  <li><a href="/files/lesson-brand.css" download>lesson-brand.css <span>CSS tô màu bài giảng theo brand</span></a></li>
+ </ul>
+</div></main>
+</body>
+</html>

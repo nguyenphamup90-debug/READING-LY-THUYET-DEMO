@@ -1,0 +1,4727 @@
+{
+ "version": "2.0",
+ "levels": [
+  {
+   "code": "A1",
+   "band": "0.0–2.0",
+   "words": "80–120",
+   "mainTopics": [
+    {
+     "id": "A1-T01",
+     "name": "My Home",
+     "subTopics": [
+      {
+       "id": "A1-T01-1",
+       "name": "my bedroom"
+      },
+      {
+       "id": "A1-T01-2",
+       "name": "my house"
+      },
+      {
+       "id": "A1-T01-3",
+       "name": "rooms in a house"
+      },
+      {
+       "id": "A1-T01-4",
+       "name": "my desk"
+      },
+      {
+       "id": "A1-T01-5",
+       "name": "cleaning my room"
+      }
+     ]
+    },
+    {
+     "id": "A1-T02",
+     "name": "My School",
+     "subTopics": [
+      {
+       "id": "A1-T02-1",
+       "name": "my classroom"
+      },
+      {
+       "id": "A1-T02-2",
+       "name": "my school bag"
+      },
+      {
+       "id": "A1-T02-3",
+       "name": "my teacher"
+      },
+      {
+       "id": "A1-T02-4",
+       "name": "break time"
+      },
+      {
+       "id": "A1-T02-5",
+       "name": "my school day"
+      }
+     ]
+    },
+    {
+     "id": "A1-T03",
+     "name": "Food",
+     "subTopics": [
+      {
+       "id": "A1-T03-1",
+       "name": "breakfast"
+      },
+      {
+       "id": "A1-T03-2",
+       "name": "my favourite food"
+      },
+      {
+       "id": "A1-T03-3",
+       "name": "my lunch box"
+      },
+      {
+       "id": "A1-T03-4",
+       "name": "noodles and rice"
+      },
+      {
+       "id": "A1-T03-5",
+       "name": "sweets and cakes"
+      }
+     ]
+    },
+    {
+     "id": "A1-T04",
+     "name": "Fruit and Vegetables",
+     "subTopics": [
+      {
+       "id": "A1-T04-1",
+       "name": "fruit I like"
+      },
+      {
+       "id": "A1-T04-2",
+       "name": "vegetables at the market"
+      },
+      {
+       "id": "A1-T04-3",
+       "name": "mangoes"
+      },
+      {
+       "id": "A1-T04-4",
+       "name": "making a salad"
+      },
+      {
+       "id": "A1-T04-5",
+       "name": "colours of fruit"
+      }
+     ]
+    },
+    {
+     "id": "A1-T05",
+     "name": "Drinks",
+     "subTopics": [
+      {
+       "id": "A1-T05-1",
+       "name": "water every day"
+      },
+      {
+       "id": "A1-T05-2",
+       "name": "milk"
+      },
+      {
+       "id": "A1-T05-3",
+       "name": "fruit juice"
+      },
+      {
+       "id": "A1-T05-4",
+       "name": "bubble tea"
+      },
+      {
+       "id": "A1-T05-5",
+       "name": "hot and cold drinks"
+      }
+     ]
+    },
+    {
+     "id": "A1-T06",
+     "name": "Pets",
+     "subTopics": [
+      {
+       "id": "A1-T06-1",
+       "name": "my cat"
+      },
+      {
+       "id": "A1-T06-2",
+       "name": "my dog"
+      },
+      {
+       "id": "A1-T06-3",
+       "name": "a fish tank"
+      },
+      {
+       "id": "A1-T06-4",
+       "name": "feeding a pet"
+      },
+      {
+       "id": "A1-T06-5",
+       "name": "a pet rabbit"
+      }
+     ]
+    },
+    {
+     "id": "A1-T07",
+     "name": "Farm Animals",
+     "subTopics": [
+      {
+       "id": "A1-T07-1",
+       "name": "cows and milk"
+      },
+      {
+       "id": "A1-T07-2",
+       "name": "chickens and eggs"
+      },
+      {
+       "id": "A1-T07-3",
+       "name": "ducks on a pond"
+      },
+      {
+       "id": "A1-T07-4",
+       "name": "a buffalo"
+      },
+      {
+       "id": "A1-T07-5",
+       "name": "pigs on a farm"
+      }
+     ]
+    },
+    {
+     "id": "A1-T08",
+     "name": "Wild Animals",
+     "subTopics": [
+      {
+       "id": "A1-T08-1",
+       "name": "elephants"
+      },
+      {
+       "id": "A1-T08-2",
+       "name": "monkeys"
+      },
+      {
+       "id": "A1-T08-3",
+       "name": "tigers"
+      },
+      {
+       "id": "A1-T08-4",
+       "name": "birds in the sky"
+      },
+      {
+       "id": "A1-T08-5",
+       "name": "animals at the zoo"
+      }
+     ]
+    },
+    {
+     "id": "A1-T09",
+     "name": "Weather",
+     "subTopics": [
+      {
+       "id": "A1-T09-1",
+       "name": "a sunny day"
+      },
+      {
+       "id": "A1-T09-2",
+       "name": "a rainy day"
+      },
+      {
+       "id": "A1-T09-3",
+       "name": "the wind"
+      },
+      {
+       "id": "A1-T09-4",
+       "name": "hot weather"
+      },
+      {
+       "id": "A1-T09-5",
+       "name": "clouds"
+      }
+     ]
+    },
+    {
+     "id": "A1-T10",
+     "name": "Seasons",
+     "subTopics": [
+      {
+       "id": "A1-T10-1",
+       "name": "summer"
+      },
+      {
+       "id": "A1-T10-2",
+       "name": "winter"
+      },
+      {
+       "id": "A1-T10-3",
+       "name": "the rainy season"
+      },
+      {
+       "id": "A1-T10-4",
+       "name": "spring flowers"
+      },
+      {
+       "id": "A1-T10-5",
+       "name": "autumn leaves"
+      }
+     ]
+    },
+    {
+     "id": "A1-T11",
+     "name": "Clothes",
+     "subTopics": [
+      {
+       "id": "A1-T11-1",
+       "name": "my school uniform"
+      },
+      {
+       "id": "A1-T11-2",
+       "name": "clothes for rain"
+      },
+      {
+       "id": "A1-T11-3",
+       "name": "my favourite T-shirt"
+      },
+      {
+       "id": "A1-T11-4",
+       "name": "shoes"
+      },
+      {
+       "id": "A1-T11-5",
+       "name": "hats"
+      }
+     ]
+    },
+    {
+     "id": "A1-T12",
+     "name": "Colours and Shapes",
+     "subTopics": [
+      {
+       "id": "A1-T12-1",
+       "name": "my favourite colour"
+      },
+      {
+       "id": "A1-T12-2",
+       "name": "shapes around me"
+      },
+      {
+       "id": "A1-T12-3",
+       "name": "colours of the rainbow"
+      },
+      {
+       "id": "A1-T12-4",
+       "name": "a red balloon"
+      },
+      {
+       "id": "A1-T12-5",
+       "name": "circles and squares"
+      }
+     ]
+    },
+    {
+     "id": "A1-T13",
+     "name": "My Body",
+     "subTopics": [
+      {
+       "id": "A1-T13-1",
+       "name": "my face"
+      },
+      {
+       "id": "A1-T13-2",
+       "name": "hands and feet"
+      },
+      {
+       "id": "A1-T13-3",
+       "name": "eyes and ears"
+      },
+      {
+       "id": "A1-T13-4",
+       "name": "growing taller"
+      },
+      {
+       "id": "A1-T13-5",
+       "name": "brushing my teeth"
+      }
+     ]
+    },
+    {
+     "id": "A1-T14",
+     "name": "Staying Healthy",
+     "subTopics": [
+      {
+       "id": "A1-T14-1",
+       "name": "washing my hands"
+      },
+      {
+       "id": "A1-T14-2",
+       "name": "sleeping well"
+      },
+      {
+       "id": "A1-T14-3",
+       "name": "going to the doctor"
+      },
+      {
+       "id": "A1-T14-4",
+       "name": "eating healthy food"
+      },
+      {
+       "id": "A1-T14-5",
+       "name": "catching a cold"
+      }
+     ]
+    },
+    {
+     "id": "A1-T15",
+     "name": "Daily Routine",
+     "subTopics": [
+      {
+       "id": "A1-T15-1",
+       "name": "getting up"
+      },
+      {
+       "id": "A1-T15-2",
+       "name": "going to bed"
+      },
+      {
+       "id": "A1-T15-3",
+       "name": "my morning"
+      },
+      {
+       "id": "A1-T15-4",
+       "name": "after school"
+      },
+      {
+       "id": "A1-T15-5",
+       "name": "my Sunday"
+      }
+     ]
+    },
+    {
+     "id": "A1-T16",
+     "name": "Hobbies",
+     "subTopics": [
+      {
+       "id": "A1-T16-1",
+       "name": "drawing"
+      },
+      {
+       "id": "A1-T16-2",
+       "name": "reading comics"
+      },
+      {
+       "id": "A1-T16-3",
+       "name": "playing chess"
+      },
+      {
+       "id": "A1-T16-4",
+       "name": "collecting stickers"
+      },
+      {
+       "id": "A1-T16-5",
+       "name": "flying a kite"
+      }
+     ]
+    },
+    {
+     "id": "A1-T17",
+     "name": "Sports",
+     "subTopics": [
+      {
+       "id": "A1-T17-1",
+       "name": "playing football"
+      },
+      {
+       "id": "A1-T17-2",
+       "name": "swimming"
+      },
+      {
+       "id": "A1-T17-3",
+       "name": "running"
+      },
+      {
+       "id": "A1-T17-4",
+       "name": "playing badminton"
+      },
+      {
+       "id": "A1-T17-5",
+       "name": "riding a bike"
+      }
+     ]
+    },
+    {
+     "id": "A1-T18",
+     "name": "Toys and Games",
+     "subTopics": [
+      {
+       "id": "A1-T18-1",
+       "name": "my favourite toy"
+      },
+      {
+       "id": "A1-T18-2",
+       "name": "board games"
+      },
+      {
+       "id": "A1-T18-3",
+       "name": "video games"
+      },
+      {
+       "id": "A1-T18-4",
+       "name": "a doll"
+      },
+      {
+       "id": "A1-T18-5",
+       "name": "building blocks"
+      }
+     ]
+    },
+    {
+     "id": "A1-T19",
+     "name": "Music",
+     "subTopics": [
+      {
+       "id": "A1-T19-1",
+       "name": "songs I like"
+      },
+      {
+       "id": "A1-T19-2",
+       "name": "singing"
+      },
+      {
+       "id": "A1-T19-3",
+       "name": "a guitar"
+      },
+      {
+       "id": "A1-T19-4",
+       "name": "a piano"
+      },
+      {
+       "id": "A1-T19-5",
+       "name": "music class"
+      }
+     ]
+    },
+    {
+     "id": "A1-T20",
+     "name": "My Town",
+     "subTopics": [
+      {
+       "id": "A1-T20-1",
+       "name": "shops in my town"
+      },
+      {
+       "id": "A1-T20-2",
+       "name": "a park"
+      },
+      {
+       "id": "A1-T20-3",
+       "name": "my street"
+      },
+      {
+       "id": "A1-T20-4",
+       "name": "a bridge"
+      },
+      {
+       "id": "A1-T20-5",
+       "name": "the river in town"
+      }
+     ]
+    },
+    {
+     "id": "A1-T21",
+     "name": "Shopping",
+     "subTopics": [
+      {
+       "id": "A1-T21-1",
+       "name": "at the supermarket"
+      },
+      {
+       "id": "A1-T21-2",
+       "name": "buying shoes"
+      },
+      {
+       "id": "A1-T21-3",
+       "name": "a bookshop"
+      },
+      {
+       "id": "A1-T21-4",
+       "name": "a toy shop"
+      },
+      {
+       "id": "A1-T21-5",
+       "name": "prices"
+      }
+     ]
+    },
+    {
+     "id": "A1-T22",
+     "name": "Transport",
+     "subTopics": [
+      {
+       "id": "A1-T22-1",
+       "name": "going to school"
+      },
+      {
+       "id": "A1-T22-2",
+       "name": "a bus"
+      },
+      {
+       "id": "A1-T22-3",
+       "name": "a train"
+      },
+      {
+       "id": "A1-T22-4",
+       "name": "a motorbike"
+      },
+      {
+       "id": "A1-T22-5",
+       "name": "an aeroplane"
+      }
+     ]
+    },
+    {
+     "id": "A1-T23",
+     "name": "Places to Go",
+     "subTopics": [
+      {
+       "id": "A1-T23-1",
+       "name": "the beach"
+      },
+      {
+       "id": "A1-T23-2",
+       "name": "the cinema"
+      },
+      {
+       "id": "A1-T23-3",
+       "name": "the library"
+      },
+      {
+       "id": "A1-T23-4",
+       "name": "the swimming pool"
+      },
+      {
+       "id": "A1-T23-5",
+       "name": "a playground"
+      }
+     ]
+    },
+    {
+     "id": "A1-T24",
+     "name": "Friends",
+     "subTopics": [
+      {
+       "id": "A1-T24-1",
+       "name": "my best friend"
+      },
+      {
+       "id": "A1-T24-2",
+       "name": "playing with friends"
+      },
+      {
+       "id": "A1-T24-3",
+       "name": "a new friend"
+      },
+      {
+       "id": "A1-T24-4",
+       "name": "sharing with friends"
+      },
+      {
+       "id": "A1-T24-5",
+       "name": "friends at school"
+      }
+     ]
+    },
+    {
+     "id": "A1-T25",
+     "name": "Birthdays and Parties",
+     "subTopics": [
+      {
+       "id": "A1-T25-1",
+       "name": "my birthday"
+      },
+      {
+       "id": "A1-T25-2",
+       "name": "a birthday cake"
+      },
+      {
+       "id": "A1-T25-3",
+       "name": "presents"
+      },
+      {
+       "id": "A1-T25-4",
+       "name": "a party game"
+      },
+      {
+       "id": "A1-T25-5",
+       "name": "party food"
+      }
+     ]
+    },
+    {
+     "id": "A1-T26",
+     "name": "Festivals",
+     "subTopics": [
+      {
+       "id": "A1-T26-1",
+       "name": "Tet"
+      },
+      {
+       "id": "A1-T26-2",
+       "name": "the Mid-Autumn Festival"
+      },
+      {
+       "id": "A1-T26-3",
+       "name": "lucky money"
+      },
+      {
+       "id": "A1-T26-4",
+       "name": "lanterns"
+      },
+      {
+       "id": "A1-T26-5",
+       "name": "New Year fireworks"
+      }
+     ]
+    },
+    {
+     "id": "A1-T27",
+     "name": "Jobs",
+     "subTopics": [
+      {
+       "id": "A1-T27-1",
+       "name": "a teacher"
+      },
+      {
+       "id": "A1-T27-2",
+       "name": "a doctor"
+      },
+      {
+       "id": "A1-T27-3",
+       "name": "a farmer"
+      },
+      {
+       "id": "A1-T27-4",
+       "name": "a police officer"
+      },
+      {
+       "id": "A1-T27-5",
+       "name": "a cook"
+      }
+     ]
+    },
+    {
+     "id": "A1-T28",
+     "name": "Nature",
+     "subTopics": [
+      {
+       "id": "A1-T28-1",
+       "name": "trees"
+      },
+      {
+       "id": "A1-T28-2",
+       "name": "flowers"
+      },
+      {
+       "id": "A1-T28-3",
+       "name": "mountains"
+      },
+      {
+       "id": "A1-T28-4",
+       "name": "the sea"
+      },
+      {
+       "id": "A1-T28-5",
+       "name": "the forest"
+      }
+     ]
+    },
+    {
+     "id": "A1-T29",
+     "name": "Sky and Space",
+     "subTopics": [
+      {
+       "id": "A1-T29-1",
+       "name": "the sun"
+      },
+      {
+       "id": "A1-T29-2",
+       "name": "the moon"
+      },
+      {
+       "id": "A1-T29-3",
+       "name": "stars"
+      },
+      {
+       "id": "A1-T29-4",
+       "name": "planets"
+      },
+      {
+       "id": "A1-T29-5",
+       "name": "an astronaut"
+      }
+     ]
+    },
+    {
+     "id": "A1-T30",
+     "name": "Technology at Home",
+     "subTopics": [
+      {
+       "id": "A1-T30-1",
+       "name": "my phone"
+      },
+      {
+       "id": "A1-T30-2",
+       "name": "the TV"
+      },
+      {
+       "id": "A1-T30-3",
+       "name": "a computer"
+      },
+      {
+       "id": "A1-T30-4",
+       "name": "a robot toy"
+      },
+      {
+       "id": "A1-T30-5",
+       "name": "taking photos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "A2",
+   "band": "2.5–3.5",
+   "words": "130–180",
+   "mainTopics": [
+    {
+     "id": "A2-T01",
+     "name": "Holidays",
+     "subTopics": [
+      {
+       "id": "A2-T01-1",
+       "name": "a beach holiday"
+      },
+      {
+       "id": "A2-T01-2",
+       "name": "a trip to the mountains"
+      },
+      {
+       "id": "A2-T01-3",
+       "name": "packing for a trip"
+      },
+      {
+       "id": "A2-T01-4",
+       "name": "a hotel stay"
+      },
+      {
+       "id": "A2-T01-5",
+       "name": "holiday photos"
+      }
+     ]
+    },
+    {
+     "id": "A2-T02",
+     "name": "Travel Abroad",
+     "subTopics": [
+      {
+       "id": "A2-T02-1",
+       "name": "visiting Singapore"
+      },
+      {
+       "id": "A2-T02-2",
+       "name": "at the airport"
+      },
+      {
+       "id": "A2-T02-3",
+       "name": "travelling by plane"
+      },
+      {
+       "id": "A2-T02-4",
+       "name": "a famous landmark"
+      },
+      {
+       "id": "A2-T02-5",
+       "name": "buying souvenirs"
+      }
+     ]
+    },
+    {
+     "id": "A2-T03",
+     "name": "Camping and Outdoors",
+     "subTopics": [
+      {
+       "id": "A2-T03-1",
+       "name": "a camping trip"
+      },
+      {
+       "id": "A2-T03-2",
+       "name": "a picnic in the park"
+      },
+      {
+       "id": "A2-T03-3",
+       "name": "hiking"
+      },
+      {
+       "id": "A2-T03-4",
+       "name": "a night under the stars"
+      },
+      {
+       "id": "A2-T03-5",
+       "name": "a campfire"
+      }
+     ]
+    },
+    {
+     "id": "A2-T04",
+     "name": "Eating Out",
+     "subTopics": [
+      {
+       "id": "A2-T04-1",
+       "name": "at a restaurant"
+      },
+      {
+       "id": "A2-T04-2",
+       "name": "street food"
+      },
+      {
+       "id": "A2-T04-3",
+       "name": "a café"
+      },
+      {
+       "id": "A2-T04-4",
+       "name": "ordering food"
+      },
+      {
+       "id": "A2-T04-5",
+       "name": "fast food"
+      }
+     ]
+    },
+    {
+     "id": "A2-T05",
+     "name": "Cooking",
+     "subTopics": [
+      {
+       "id": "A2-T05-1",
+       "name": "cooking a simple meal"
+      },
+      {
+       "id": "A2-T05-2",
+       "name": "making pho"
+      },
+      {
+       "id": "A2-T05-3",
+       "name": "baking bread"
+      },
+      {
+       "id": "A2-T05-4",
+       "name": "a cooking class"
+      },
+      {
+       "id": "A2-T05-5",
+       "name": "following a recipe"
+      }
+     ]
+    },
+    {
+     "id": "A2-T06",
+     "name": "Health Habits",
+     "subTopics": [
+      {
+       "id": "A2-T06-1",
+       "name": "drinking enough water"
+      },
+      {
+       "id": "A2-T06-2",
+       "name": "walking every day"
+      },
+      {
+       "id": "A2-T06-3",
+       "name": "healthy snacks"
+      },
+      {
+       "id": "A2-T06-4",
+       "name": "a visit to the dentist"
+      },
+      {
+       "id": "A2-T06-5",
+       "name": "staying fit"
+      }
+     ]
+    },
+    {
+     "id": "A2-T07",
+     "name": "Feelings",
+     "subTopics": [
+      {
+       "id": "A2-T07-1",
+       "name": "being nervous before a test"
+      },
+      {
+       "id": "A2-T07-2",
+       "name": "feeling homesick"
+      },
+      {
+       "id": "A2-T07-3",
+       "name": "being tired"
+      },
+      {
+       "id": "A2-T07-4",
+       "name": "keeping calm"
+      },
+      {
+       "id": "A2-T07-5",
+       "name": "feeling proud"
+      }
+     ]
+    },
+    {
+     "id": "A2-T08",
+     "name": "School Life",
+     "subTopics": [
+      {
+       "id": "A2-T08-1",
+       "name": "a school club"
+      },
+      {
+       "id": "A2-T08-2",
+       "name": "a school trip"
+      },
+      {
+       "id": "A2-T08-3",
+       "name": "exams"
+      },
+      {
+       "id": "A2-T08-4",
+       "name": "my favourite lesson"
+      },
+      {
+       "id": "A2-T08-5",
+       "name": "school rules"
+      }
+     ]
+    },
+    {
+     "id": "A2-T09",
+     "name": "Learning English",
+     "subTopics": [
+      {
+       "id": "A2-T09-1",
+       "name": "learning new words"
+      },
+      {
+       "id": "A2-T09-2",
+       "name": "speaking practice"
+      },
+      {
+       "id": "A2-T09-3",
+       "name": "an English club"
+      },
+      {
+       "id": "A2-T09-4",
+       "name": "watching films in English"
+      },
+      {
+       "id": "A2-T09-5",
+       "name": "a language app"
+      }
+     ]
+    },
+    {
+     "id": "A2-T10",
+     "name": "Part-time Jobs",
+     "subTopics": [
+      {
+       "id": "A2-T10-1",
+       "name": "a summer job"
+      },
+      {
+       "id": "A2-T10-2",
+       "name": "working in a shop"
+      },
+      {
+       "id": "A2-T10-3",
+       "name": "a job interview"
+      },
+      {
+       "id": "A2-T10-4",
+       "name": "a café job"
+      },
+      {
+       "id": "A2-T10-5",
+       "name": "helping at a market stall"
+      }
+     ]
+    },
+    {
+     "id": "A2-T11",
+     "name": "Money",
+     "subTopics": [
+      {
+       "id": "A2-T11-1",
+       "name": "saving money"
+      },
+      {
+       "id": "A2-T11-2",
+       "name": "a piggy bank"
+      },
+      {
+       "id": "A2-T11-3",
+       "name": "spending wisely"
+      },
+      {
+       "id": "A2-T11-4",
+       "name": "a bank"
+      },
+      {
+       "id": "A2-T11-5",
+       "name": "prices then and now"
+      }
+     ]
+    },
+    {
+     "id": "A2-T12",
+     "name": "Buying and Selling",
+     "subTopics": [
+      {
+       "id": "A2-T12-1",
+       "name": "online shopping"
+      },
+      {
+       "id": "A2-T12-2",
+       "name": "a night market"
+      },
+      {
+       "id": "A2-T12-3",
+       "name": "sales and discounts"
+      },
+      {
+       "id": "A2-T12-4",
+       "name": "buying a present"
+      },
+      {
+       "id": "A2-T12-5",
+       "name": "a shopping centre"
+      }
+     ]
+    },
+    {
+     "id": "A2-T13",
+     "name": "Sports Events",
+     "subTopics": [
+      {
+       "id": "A2-T13-1",
+       "name": "a school sports day"
+      },
+      {
+       "id": "A2-T13-2",
+       "name": "a football match"
+      },
+      {
+       "id": "A2-T13-3",
+       "name": "a fun run"
+      },
+      {
+       "id": "A2-T13-4",
+       "name": "a swimming race"
+      },
+      {
+       "id": "A2-T13-5",
+       "name": "a famous athlete"
+      }
+     ]
+    },
+    {
+     "id": "A2-T14",
+     "name": "Free-time Activities",
+     "subTopics": [
+      {
+       "id": "A2-T14-1",
+       "name": "learning the guitar"
+      },
+      {
+       "id": "A2-T14-2",
+       "name": "photography"
+      },
+      {
+       "id": "A2-T14-3",
+       "name": "gardening"
+      },
+      {
+       "id": "A2-T14-4",
+       "name": "dancing"
+      },
+      {
+       "id": "A2-T14-5",
+       "name": "making videos"
+      }
+     ]
+    },
+    {
+     "id": "A2-T15",
+     "name": "Entertainment",
+     "subTopics": [
+      {
+       "id": "A2-T15-1",
+       "name": "going to the cinema"
+      },
+      {
+       "id": "A2-T15-2",
+       "name": "a music concert"
+      },
+      {
+       "id": "A2-T15-3",
+       "name": "a TV quiz show"
+      },
+      {
+       "id": "A2-T15-4",
+       "name": "a magic show"
+      },
+      {
+       "id": "A2-T15-5",
+       "name": "a comedy film"
+      }
+     ]
+    },
+    {
+     "id": "A2-T16",
+     "name": "Social Media",
+     "subTopics": [
+      {
+       "id": "A2-T16-1",
+       "name": "posting photos"
+      },
+      {
+       "id": "A2-T16-2",
+       "name": "video calls"
+      },
+      {
+       "id": "A2-T16-3",
+       "name": "a famous YouTuber"
+      },
+      {
+       "id": "A2-T16-4",
+       "name": "emojis"
+      },
+      {
+       "id": "A2-T16-5",
+       "name": "messaging apps"
+      }
+     ]
+    },
+    {
+     "id": "A2-T17",
+     "name": "Neighbourhood",
+     "subTopics": [
+      {
+       "id": "A2-T17-1",
+       "name": "my neighbours"
+      },
+      {
+       "id": "A2-T17-2",
+       "name": "a local market"
+      },
+      {
+       "id": "A2-T17-3",
+       "name": "the local library"
+      },
+      {
+       "id": "A2-T17-4",
+       "name": "a new café"
+      },
+      {
+       "id": "A2-T17-5",
+       "name": "a community event"
+      }
+     ]
+    },
+    {
+     "id": "A2-T18",
+     "name": "City and Countryside",
+     "subTopics": [
+      {
+       "id": "A2-T18-1",
+       "name": "life in a village"
+      },
+      {
+       "id": "A2-T18-2",
+       "name": "a big city"
+      },
+      {
+       "id": "A2-T18-3",
+       "name": "a weekend in the countryside"
+      },
+      {
+       "id": "A2-T18-4",
+       "name": "a city at night"
+      },
+      {
+       "id": "A2-T18-5",
+       "name": "rice fields"
+      }
+     ]
+    },
+    {
+     "id": "A2-T19",
+     "name": "Public Transport",
+     "subTopics": [
+      {
+       "id": "A2-T19-1",
+       "name": "taking the bus"
+      },
+      {
+       "id": "A2-T19-2",
+       "name": "the metro"
+      },
+      {
+       "id": "A2-T19-3",
+       "name": "a taxi ride"
+      },
+      {
+       "id": "A2-T19-4",
+       "name": "a long train journey"
+      },
+      {
+       "id": "A2-T19-5",
+       "name": "a ferry trip"
+      }
+     ]
+    },
+    {
+     "id": "A2-T20",
+     "name": "Celebrations",
+     "subTopics": [
+      {
+       "id": "A2-T20-1",
+       "name": "a wedding"
+      },
+      {
+       "id": "A2-T20-2",
+       "name": "a graduation day"
+      },
+      {
+       "id": "A2-T20-3",
+       "name": "Christmas in Vietnam"
+      },
+      {
+       "id": "A2-T20-4",
+       "name": "Teachers' Day"
+      },
+      {
+       "id": "A2-T20-5",
+       "name": "a surprise party"
+      }
+     ]
+    },
+    {
+     "id": "A2-T21",
+     "name": "Customs Around the World",
+     "subTopics": [
+      {
+       "id": "A2-T21-1",
+       "name": "greetings in other countries"
+      },
+      {
+       "id": "A2-T21-2",
+       "name": "table manners"
+      },
+      {
+       "id": "A2-T21-3",
+       "name": "gifts in other cultures"
+      },
+      {
+       "id": "A2-T21-4",
+       "name": "traditional clothes"
+      },
+      {
+       "id": "A2-T21-5",
+       "name": "festivals abroad"
+      }
+     ]
+    },
+    {
+     "id": "A2-T22",
+     "name": "Wild Weather",
+     "subTopics": [
+      {
+       "id": "A2-T22-1",
+       "name": "a big storm"
+      },
+      {
+       "id": "A2-T22-2",
+       "name": "thunder and lightning"
+      },
+      {
+       "id": "A2-T22-3",
+       "name": "a flood in a village"
+      },
+      {
+       "id": "A2-T22-4",
+       "name": "a hot summer"
+      },
+      {
+       "id": "A2-T22-5",
+       "name": "a typhoon warning"
+      }
+     ]
+    },
+    {
+     "id": "A2-T23",
+     "name": "Animal Care",
+     "subTopics": [
+      {
+       "id": "A2-T23-1",
+       "name": "looking after a dog"
+      },
+      {
+       "id": "A2-T23-2",
+       "name": "feeding ducks"
+      },
+      {
+       "id": "A2-T23-3",
+       "name": "a wildlife park"
+      },
+      {
+       "id": "A2-T23-4",
+       "name": "animals in winter"
+      },
+      {
+       "id": "A2-T23-5",
+       "name": "an aquarium visit"
+      }
+     ]
+    },
+    {
+     "id": "A2-T24",
+     "name": "Green Habits",
+     "subTopics": [
+      {
+       "id": "A2-T24-1",
+       "name": "saving water at home"
+      },
+      {
+       "id": "A2-T24-2",
+       "name": "switching off lights"
+      },
+      {
+       "id": "A2-T24-3",
+       "name": "recycling bottles"
+      },
+      {
+       "id": "A2-T24-4",
+       "name": "a clean-up day at the beach"
+      },
+      {
+       "id": "A2-T24-5",
+       "name": "planting a tree"
+      }
+     ]
+    },
+    {
+     "id": "A2-T25",
+     "name": "Science Around Us",
+     "subTopics": [
+      {
+       "id": "A2-T25-1",
+       "name": "how plants grow"
+      },
+      {
+       "id": "A2-T25-2",
+       "name": "a science fair"
+      },
+      {
+       "id": "A2-T25-3",
+       "name": "simple experiments"
+      },
+      {
+       "id": "A2-T25-4",
+       "name": "the water cycle"
+      },
+      {
+       "id": "A2-T25-5",
+       "name": "a science museum"
+      }
+     ]
+    },
+    {
+     "id": "A2-T26",
+     "name": "Long Ago",
+     "subTopics": [
+      {
+       "id": "A2-T26-1",
+       "name": "life 100 years ago"
+      },
+      {
+       "id": "A2-T26-2",
+       "name": "ancient Egypt"
+      },
+      {
+       "id": "A2-T26-3",
+       "name": "the first plane"
+      },
+      {
+       "id": "A2-T26-4",
+       "name": "old toys"
+      },
+      {
+       "id": "A2-T26-5",
+       "name": "a history museum"
+      }
+     ]
+    },
+    {
+     "id": "A2-T27",
+     "name": "Famous People",
+     "subTopics": [
+      {
+       "id": "A2-T27-1",
+       "name": "a famous scientist"
+      },
+      {
+       "id": "A2-T27-2",
+       "name": "a famous explorer"
+      },
+      {
+       "id": "A2-T27-3",
+       "name": "a singer I like"
+      },
+      {
+       "id": "A2-T27-4",
+       "name": "a sports star"
+      },
+      {
+       "id": "A2-T27-5",
+       "name": "a famous inventor"
+      }
+     ]
+    },
+    {
+     "id": "A2-T28",
+     "name": "Communication",
+     "subTopics": [
+      {
+       "id": "A2-T28-1",
+       "name": "writing a letter"
+      },
+      {
+       "id": "A2-T28-2",
+       "name": "speaking on the phone"
+      },
+      {
+       "id": "A2-T28-3",
+       "name": "sign language"
+      },
+      {
+       "id": "A2-T28-4",
+       "name": "postcards"
+      },
+      {
+       "id": "A2-T28-5",
+       "name": "a school newspaper"
+      }
+     ]
+    },
+    {
+     "id": "A2-T29",
+     "name": "Rules and Safety",
+     "subTopics": [
+      {
+       "id": "A2-T29-1",
+       "name": "rules in my town"
+      },
+      {
+       "id": "A2-T29-2",
+       "name": "road safety for children"
+      },
+      {
+       "id": "A2-T29-3",
+       "name": "emergency numbers"
+      },
+      {
+       "id": "A2-T29-4",
+       "name": "fire safety"
+      },
+      {
+       "id": "A2-T29-5",
+       "name": "swimming safety"
+      }
+     ]
+    },
+    {
+     "id": "A2-T30",
+     "name": "Helping Others",
+     "subTopics": [
+      {
+       "id": "A2-T30-1",
+       "name": "a charity day"
+      },
+      {
+       "id": "A2-T30-2",
+       "name": "helping a stranger"
+      },
+      {
+       "id": "A2-T30-3",
+       "name": "volunteering at school"
+      },
+      {
+       "id": "A2-T30-4",
+       "name": "a kind neighbour"
+      },
+      {
+       "id": "A2-T30-5",
+       "name": "donating books"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "B1",
+   "band": "4.0–5.0",
+   "words": "200–260",
+   "mainTopics": [
+    {
+     "id": "B1-T01",
+     "name": "Recycling and Waste",
+     "subTopics": [
+      {
+       "id": "B1-T01-1",
+       "name": "recycling at home"
+      },
+      {
+       "id": "B1-T01-2",
+       "name": "plastic bags"
+      },
+      {
+       "id": "B1-T01-3",
+       "name": "food waste at school"
+      },
+      {
+       "id": "B1-T01-4",
+       "name": "second-hand shops"
+      },
+      {
+       "id": "B1-T01-5",
+       "name": "litter in parks"
+      }
+     ]
+    },
+    {
+     "id": "B1-T02",
+     "name": "Pollution",
+     "subTopics": [
+      {
+       "id": "B1-T02-1",
+       "name": "air pollution in cities"
+      },
+      {
+       "id": "B1-T02-2",
+       "name": "noise pollution"
+      },
+      {
+       "id": "B1-T02-3",
+       "name": "plastic in rivers"
+      },
+      {
+       "id": "B1-T02-4",
+       "name": "light pollution"
+      },
+      {
+       "id": "B1-T02-5",
+       "name": "dirty beaches"
+      }
+     ]
+    },
+    {
+     "id": "B1-T03",
+     "name": "Healthy Lifestyles",
+     "subTopics": [
+      {
+       "id": "B1-T03-1",
+       "name": "fast food and health"
+      },
+      {
+       "id": "B1-T03-2",
+       "name": "sleep and teenagers"
+      },
+      {
+       "id": "B1-T03-3",
+       "name": "sugar in drinks"
+      },
+      {
+       "id": "B1-T03-4",
+       "name": "walking for health"
+      },
+      {
+       "id": "B1-T03-5",
+       "name": "screen time"
+      }
+     ]
+    },
+    {
+     "id": "B1-T04",
+     "name": "Study Habits",
+     "subTopics": [
+      {
+       "id": "B1-T04-1",
+       "name": "homework habits"
+      },
+      {
+       "id": "B1-T04-2",
+       "name": "school uniforms"
+      },
+      {
+       "id": "B1-T04-3",
+       "name": "studying abroad"
+      },
+      {
+       "id": "B1-T04-4",
+       "name": "gap years"
+      },
+      {
+       "id": "B1-T04-5",
+       "name": "online homework tools"
+      }
+     ]
+    },
+    {
+     "id": "B1-T05",
+     "name": "Teens and Technology",
+     "subTopics": [
+      {
+       "id": "B1-T05-1",
+       "name": "teenagers and smartphones"
+      },
+      {
+       "id": "B1-T05-2",
+       "name": "online games"
+      },
+      {
+       "id": "B1-T05-3",
+       "name": "smart watches"
+      },
+      {
+       "id": "B1-T05-4",
+       "name": "apps for learning"
+      },
+      {
+       "id": "B1-T05-5",
+       "name": "video chatting with friends"
+      }
+     ]
+    },
+    {
+     "id": "B1-T06",
+     "name": "Work and Careers",
+     "subTopics": [
+      {
+       "id": "B1-T06-1",
+       "name": "working from home"
+      },
+      {
+       "id": "B1-T06-2",
+       "name": "choosing a career"
+      },
+      {
+       "id": "B1-T06-3",
+       "name": "unusual jobs"
+      },
+      {
+       "id": "B1-T06-4",
+       "name": "teamwork at work"
+      },
+      {
+       "id": "B1-T06-5",
+       "name": "starting a small business"
+      }
+     ]
+    },
+    {
+     "id": "B1-T07",
+     "name": "Tourism",
+     "subTopics": [
+      {
+       "id": "B1-T07-1",
+       "name": "tourism in a small town"
+      },
+      {
+       "id": "B1-T07-2",
+       "name": "budget travel"
+      },
+      {
+       "id": "B1-T07-3",
+       "name": "backpacking"
+      },
+      {
+       "id": "B1-T07-4",
+       "name": "travelling alone"
+      },
+      {
+       "id": "B1-T07-5",
+       "name": "youth hostels"
+      }
+     ]
+    },
+    {
+     "id": "B1-T08",
+     "name": "City Life",
+     "subTopics": [
+      {
+       "id": "B1-T08-1",
+       "name": "public parks"
+      },
+      {
+       "id": "B1-T08-2",
+       "name": "city life vs country life"
+      },
+      {
+       "id": "B1-T08-3",
+       "name": "street markets"
+      },
+      {
+       "id": "B1-T08-4",
+       "name": "smart cities"
+      },
+      {
+       "id": "B1-T08-5",
+       "name": "bike lanes"
+      }
+     ]
+    },
+    {
+     "id": "B1-T09",
+     "name": "Transport Choices",
+     "subTopics": [
+      {
+       "id": "B1-T09-1",
+       "name": "cycling in cities"
+      },
+      {
+       "id": "B1-T09-2",
+       "name": "electric scooters"
+      },
+      {
+       "id": "B1-T09-3",
+       "name": "car sharing"
+      },
+      {
+       "id": "B1-T09-4",
+       "name": "traffic jams"
+      },
+      {
+       "id": "B1-T09-5",
+       "name": "motorbikes in Asia"
+      }
+     ]
+    },
+    {
+     "id": "B1-T10",
+     "name": "Animals and People",
+     "subTopics": [
+      {
+       "id": "B1-T10-1",
+       "name": "the role of zoos"
+      },
+      {
+       "id": "B1-T10-2",
+       "name": "pets and their owners"
+      },
+      {
+       "id": "B1-T10-3",
+       "name": "animal rescue centres"
+      },
+      {
+       "id": "B1-T10-4",
+       "name": "animals in cities"
+      },
+      {
+       "id": "B1-T10-5",
+       "name": "working dogs"
+      }
+     ]
+    },
+    {
+     "id": "B1-T11",
+     "name": "Food Around the World",
+     "subTopics": [
+      {
+       "id": "B1-T11-1",
+       "name": "coffee culture"
+      },
+      {
+       "id": "B1-T11-2",
+       "name": "the history of chocolate"
+      },
+      {
+       "id": "B1-T11-3",
+       "name": "street food in Asia"
+      },
+      {
+       "id": "B1-T11-4",
+       "name": "vegetarian diets"
+      },
+      {
+       "id": "B1-T11-5",
+       "name": "spices"
+      }
+     ]
+    },
+    {
+     "id": "B1-T12",
+     "name": "Sport and Teamwork",
+     "subTopics": [
+      {
+       "id": "B1-T12-1",
+       "name": "team sports"
+      },
+      {
+       "id": "B1-T12-2",
+       "name": "extreme sports"
+      },
+      {
+       "id": "B1-T12-3",
+       "name": "e-sports"
+      },
+      {
+       "id": "B1-T12-4",
+       "name": "sport for older people"
+      },
+      {
+       "id": "B1-T12-5",
+       "name": "school sports clubs"
+      }
+     ]
+    },
+    {
+     "id": "B1-T13",
+     "name": "Arts and Crafts",
+     "subTopics": [
+      {
+       "id": "B1-T13-1",
+       "name": "learning a musical instrument"
+      },
+      {
+       "id": "B1-T13-2",
+       "name": "street art"
+      },
+      {
+       "id": "B1-T13-3",
+       "name": "film festivals"
+      },
+      {
+       "id": "B1-T13-4",
+       "name": "traditional crafts"
+      },
+      {
+       "id": "B1-T13-5",
+       "name": "museums today"
+      }
+     ]
+    },
+    {
+     "id": "B1-T14",
+     "name": "Media Today",
+     "subTopics": [
+      {
+       "id": "B1-T14-1",
+       "name": "advertising on TV"
+      },
+      {
+       "id": "B1-T14-2",
+       "name": "fake news"
+      },
+      {
+       "id": "B1-T14-3",
+       "name": "podcasts"
+      },
+      {
+       "id": "B1-T14-4",
+       "name": "newspapers today"
+      },
+      {
+       "id": "B1-T14-5",
+       "name": "celebrities and young people"
+      }
+     ]
+    },
+    {
+     "id": "B1-T15",
+     "name": "Shopping Habits",
+     "subTopics": [
+      {
+       "id": "B1-T15-1",
+       "name": "shopping malls"
+      },
+      {
+       "id": "B1-T15-2",
+       "name": "brand names"
+      },
+      {
+       "id": "B1-T15-3",
+       "name": "online vs in-store shopping"
+      },
+      {
+       "id": "B1-T15-4",
+       "name": "packaging"
+      },
+      {
+       "id": "B1-T15-5",
+       "name": "loyalty cards"
+      }
+     ]
+    },
+    {
+     "id": "B1-T16",
+     "name": "Money Habits",
+     "subTopics": [
+      {
+       "id": "B1-T16-1",
+       "name": "the history of money"
+      },
+      {
+       "id": "B1-T16-2",
+       "name": "credit cards"
+      },
+      {
+       "id": "B1-T16-3",
+       "name": "saving vs spending"
+      },
+      {
+       "id": "B1-T16-4",
+       "name": "young people and money"
+      },
+      {
+       "id": "B1-T16-5",
+       "name": "tipping around the world"
+      }
+     ]
+    },
+    {
+     "id": "B1-T17",
+     "name": "Inventions",
+     "subTopics": [
+      {
+       "id": "B1-T17-1",
+       "name": "the invention of paper"
+      },
+      {
+       "id": "B1-T17-2",
+       "name": "famous inventors"
+      },
+      {
+       "id": "B1-T17-3",
+       "name": "the history of the bicycle"
+      },
+      {
+       "id": "B1-T17-4",
+       "name": "the light bulb"
+      },
+      {
+       "id": "B1-T17-5",
+       "name": "the history of the postal service"
+      }
+     ]
+    },
+    {
+     "id": "B1-T18",
+     "name": "History and Heritage",
+     "subTopics": [
+      {
+       "id": "B1-T18-1",
+       "name": "the Silk Road"
+      },
+      {
+       "id": "B1-T18-2",
+       "name": "old castles"
+      },
+      {
+       "id": "B1-T18-3",
+       "name": "the history of tea"
+      },
+      {
+       "id": "B1-T18-4",
+       "name": "ancient Rome"
+      },
+      {
+       "id": "B1-T18-5",
+       "name": "world heritage sites"
+      }
+     ]
+    },
+    {
+     "id": "B1-T19",
+     "name": "Languages",
+     "subTopics": [
+      {
+       "id": "B1-T19-1",
+       "name": "learning languages online"
+      },
+      {
+       "id": "B1-T19-2",
+       "name": "body language"
+      },
+      {
+       "id": "B1-T19-3",
+       "name": "English as a global language"
+      },
+      {
+       "id": "B1-T19-4",
+       "name": "dialects"
+      },
+      {
+       "id": "B1-T19-5",
+       "name": "texting language"
+      }
+     ]
+    },
+    {
+     "id": "B1-T20",
+     "name": "Behaviour",
+     "subTopics": [
+      {
+       "id": "B1-T20-1",
+       "name": "habits and how to change them"
+      },
+      {
+       "id": "B1-T20-2",
+       "name": "shyness"
+      },
+      {
+       "id": "B1-T20-3",
+       "name": "the benefits of laughter"
+      },
+      {
+       "id": "B1-T20-4",
+       "name": "why we procrastinate"
+      },
+      {
+       "id": "B1-T20-5",
+       "name": "colour and mood"
+      }
+     ]
+    },
+    {
+     "id": "B1-T21",
+     "name": "Festivals and Traditions",
+     "subTopics": [
+      {
+       "id": "B1-T21-1",
+       "name": "festivals around the world"
+      },
+      {
+       "id": "B1-T21-2",
+       "name": "traditional games"
+      },
+      {
+       "id": "B1-T21-3",
+       "name": "national dress"
+      },
+      {
+       "id": "B1-T21-4",
+       "name": "gift-giving customs"
+      },
+      {
+       "id": "B1-T21-5",
+       "name": "wedding traditions"
+      }
+     ]
+    },
+    {
+     "id": "B1-T22",
+     "name": "The Solar System",
+     "subTopics": [
+      {
+       "id": "B1-T22-1",
+       "name": "the planets"
+      },
+      {
+       "id": "B1-T22-2",
+       "name": "satellites"
+      },
+      {
+       "id": "B1-T22-3",
+       "name": "becoming an astronaut"
+      },
+      {
+       "id": "B1-T22-4",
+       "name": "telescopes"
+      },
+      {
+       "id": "B1-T22-5",
+       "name": "the moon landing"
+      }
+     ]
+    },
+    {
+     "id": "B1-T23",
+     "name": "Energy at Home",
+     "subTopics": [
+      {
+       "id": "B1-T23-1",
+       "name": "saving energy"
+      },
+      {
+       "id": "B1-T23-2",
+       "name": "wind farms"
+      },
+      {
+       "id": "B1-T23-3",
+       "name": "energy-saving light bulbs"
+      },
+      {
+       "id": "B1-T23-4",
+       "name": "where electricity comes from"
+      },
+      {
+       "id": "B1-T23-5",
+       "name": "solar panels"
+      }
+     ]
+    },
+    {
+     "id": "B1-T24",
+     "name": "Water",
+     "subTopics": [
+      {
+       "id": "B1-T24-1",
+       "name": "water shortages"
+      },
+      {
+       "id": "B1-T24-2",
+       "name": "clean drinking water"
+      },
+      {
+       "id": "B1-T24-3",
+       "name": "bottled water"
+      },
+      {
+       "id": "B1-T24-4",
+       "name": "fishing villages"
+      },
+      {
+       "id": "B1-T24-5",
+       "name": "lighthouses"
+      }
+     ]
+    },
+    {
+     "id": "B1-T25",
+     "name": "Farming",
+     "subTopics": [
+      {
+       "id": "B1-T25-1",
+       "name": "organic food"
+      },
+      {
+       "id": "B1-T25-2",
+       "name": "urban gardens"
+      },
+      {
+       "id": "B1-T25-3",
+       "name": "rice farming in Asia"
+      },
+      {
+       "id": "B1-T25-4",
+       "name": "the life of a farmer"
+      },
+      {
+       "id": "B1-T25-5",
+       "name": "growing food at school"
+      }
+     ]
+    },
+    {
+     "id": "B1-T26",
+     "name": "Community",
+     "subTopics": [
+      {
+       "id": "B1-T26-1",
+       "name": "neighbourhood friendships"
+      },
+      {
+       "id": "B1-T26-2",
+       "name": "community centres"
+      },
+      {
+       "id": "B1-T26-3",
+       "name": "older people today"
+      },
+      {
+       "id": "B1-T26-4",
+       "name": "young people and free time"
+      },
+      {
+       "id": "B1-T26-5",
+       "name": "local heroes"
+      }
+     ]
+    },
+    {
+     "id": "B1-T27",
+     "name": "Public Services",
+     "subTopics": [
+      {
+       "id": "B1-T27-1",
+       "name": "free public transport"
+      },
+      {
+       "id": "B1-T27-2",
+       "name": "speed limits"
+      },
+      {
+       "id": "B1-T27-3",
+       "name": "local councils"
+      },
+      {
+       "id": "B1-T27-4",
+       "name": "public hospitals"
+      },
+      {
+       "id": "B1-T27-5",
+       "name": "smoking bans"
+      }
+     ]
+    },
+    {
+     "id": "B1-T28",
+     "name": "Natural Events",
+     "subTopics": [
+      {
+       "id": "B1-T28-1",
+       "name": "typhoons"
+      },
+      {
+       "id": "B1-T28-2",
+       "name": "how volcanoes work"
+      },
+      {
+       "id": "B1-T28-3",
+       "name": "earthquake safety"
+      },
+      {
+       "id": "B1-T28-4",
+       "name": "deserts of the world"
+      },
+      {
+       "id": "B1-T28-5",
+       "name": "how mountains form"
+      }
+     ]
+    },
+    {
+     "id": "B1-T29",
+     "name": "Science in Daily Life",
+     "subTopics": [
+      {
+       "id": "B1-T29-1",
+       "name": "everyday chemistry"
+      },
+      {
+       "id": "B1-T29-2",
+       "name": "the microscope"
+      },
+      {
+       "id": "B1-T29-3",
+       "name": "women in science"
+      },
+      {
+       "id": "B1-T29-4",
+       "name": "science on TV"
+      },
+      {
+       "id": "B1-T29-5",
+       "name": "how weather forecasts work"
+      }
+     ]
+    },
+    {
+     "id": "B1-T30",
+     "name": "Values",
+     "subTopics": [
+      {
+       "id": "B1-T30-1",
+       "name": "why people volunteer"
+      },
+      {
+       "id": "B1-T30-2",
+       "name": "white lies"
+      },
+      {
+       "id": "B1-T30-3",
+       "name": "kindness to animals"
+      },
+      {
+       "id": "B1-T30-4",
+       "name": "giving to charity"
+      },
+      {
+       "id": "B1-T30-5",
+       "name": "rules and freedom"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "B2",
+   "band": "5.5–6.5",
+   "words": "280–350",
+   "mainTopics": [
+    {
+     "id": "B2-T01",
+     "name": "Urbanisation",
+     "subTopics": [
+      {
+       "id": "B2-T01-1",
+       "name": "megacities"
+      },
+      {
+       "id": "B2-T01-2",
+       "name": "green roofs"
+      },
+      {
+       "id": "B2-T01-3",
+       "name": "informal settlements"
+      },
+      {
+       "id": "B2-T01-4",
+       "name": "urban regeneration"
+      },
+      {
+       "id": "B2-T01-5",
+       "name": "moving from villages to cities"
+      }
+     ]
+    },
+    {
+     "id": "B2-T02",
+     "name": "Climate Change",
+     "subTopics": [
+      {
+       "id": "B2-T02-1",
+       "name": "climate change and farming"
+      },
+      {
+       "id": "B2-T02-2",
+       "name": "carbon footprints"
+      },
+      {
+       "id": "B2-T02-3",
+       "name": "extreme heat"
+      },
+      {
+       "id": "B2-T02-4",
+       "name": "rising sea levels"
+      },
+      {
+       "id": "B2-T02-5",
+       "name": "climate change and tourism"
+      }
+     ]
+    },
+    {
+     "id": "B2-T03",
+     "name": "Forests and Land",
+     "subTopics": [
+      {
+       "id": "B2-T03-1",
+       "name": "deforestation"
+      },
+      {
+       "id": "B2-T03-2",
+       "name": "desertification"
+      },
+      {
+       "id": "B2-T03-3",
+       "name": "protecting wetlands"
+      },
+      {
+       "id": "B2-T03-4",
+       "name": "reforestation projects"
+      },
+      {
+       "id": "B2-T03-5",
+       "name": "palm oil"
+      }
+     ]
+    },
+    {
+     "id": "B2-T04",
+     "name": "Renewable Energy",
+     "subTopics": [
+      {
+       "id": "B2-T04-1",
+       "name": "solar power"
+      },
+      {
+       "id": "B2-T04-2",
+       "name": "wind energy"
+      },
+      {
+       "id": "B2-T04-3",
+       "name": "hydroelectric dams"
+      },
+      {
+       "id": "B2-T04-4",
+       "name": "biofuels"
+      },
+      {
+       "id": "B2-T04-5",
+       "name": "nuclear power"
+      }
+     ]
+    },
+    {
+     "id": "B2-T05",
+     "name": "Modern Education",
+     "subTopics": [
+      {
+       "id": "B2-T05-1",
+       "name": "online learning"
+      },
+      {
+       "id": "B2-T05-2",
+       "name": "massive online courses"
+      },
+      {
+       "id": "B2-T05-3",
+       "name": "homeschooling"
+      },
+      {
+       "id": "B2-T05-4",
+       "name": "bilingual education"
+      },
+      {
+       "id": "B2-T05-5",
+       "name": "university fees"
+      }
+     ]
+    },
+    {
+     "id": "B2-T06",
+     "name": "The Workplace",
+     "subTopics": [
+      {
+       "id": "B2-T06-1",
+       "name": "workplace diversity"
+      },
+      {
+       "id": "B2-T06-2",
+       "name": "stress in the workplace"
+      },
+      {
+       "id": "B2-T06-3",
+       "name": "job satisfaction"
+      },
+      {
+       "id": "B2-T06-4",
+       "name": "the four-day week"
+      },
+      {
+       "id": "B2-T06-5",
+       "name": "the gender pay gap"
+      }
+     ]
+    },
+    {
+     "id": "B2-T07",
+     "name": "Advertising",
+     "subTopics": [
+      {
+       "id": "B2-T07-1",
+       "name": "advertising aimed at children"
+      },
+      {
+       "id": "B2-T07-2",
+       "name": "influencer marketing"
+      },
+      {
+       "id": "B2-T07-3",
+       "name": "product placement"
+      },
+      {
+       "id": "B2-T07-4",
+       "name": "media and body image"
+      },
+      {
+       "id": "B2-T07-5",
+       "name": "social media and the news"
+      }
+     ]
+    },
+    {
+     "id": "B2-T08",
+     "name": "Consumer Culture",
+     "subTopics": [
+      {
+       "id": "B2-T08-1",
+       "name": "fast fashion"
+      },
+      {
+       "id": "B2-T08-2",
+       "name": "the psychology of sales"
+      },
+      {
+       "id": "B2-T08-3",
+       "name": "ethical shopping"
+      },
+      {
+       "id": "B2-T08-4",
+       "name": "cashless payments"
+      },
+      {
+       "id": "B2-T08-5",
+       "name": "the rise of consumer culture"
+      }
+     ]
+    },
+    {
+     "id": "B2-T09",
+     "name": "Wildlife Conservation",
+     "subTopics": [
+      {
+       "id": "B2-T09-1",
+       "name": "endangered species"
+      },
+      {
+       "id": "B2-T09-2",
+       "name": "invasive species"
+      },
+      {
+       "id": "B2-T09-3",
+       "name": "poaching"
+      },
+      {
+       "id": "B2-T09-4",
+       "name": "animals in entertainment"
+      },
+      {
+       "id": "B2-T09-5",
+       "name": "national parks"
+      }
+     ]
+    },
+    {
+     "id": "B2-T10",
+     "name": "Public Health",
+     "subTopics": [
+      {
+       "id": "B2-T10-1",
+       "name": "public health campaigns"
+      },
+      {
+       "id": "B2-T10-2",
+       "name": "vaccines and immunity"
+      },
+      {
+       "id": "B2-T10-3",
+       "name": "mental health at work"
+      },
+      {
+       "id": "B2-T10-4",
+       "name": "ageing and exercise"
+      },
+      {
+       "id": "B2-T10-5",
+       "name": "traditional medicine"
+      }
+     ]
+    },
+    {
+     "id": "B2-T11",
+     "name": "Food Systems",
+     "subTopics": [
+      {
+       "id": "B2-T11-1",
+       "name": "food waste"
+      },
+      {
+       "id": "B2-T11-2",
+       "name": "plant-based meat"
+      },
+      {
+       "id": "B2-T11-3",
+       "name": "food labelling"
+      },
+      {
+       "id": "B2-T11-4",
+       "name": "obesity in children"
+      },
+      {
+       "id": "B2-T11-5",
+       "name": "food security"
+      }
+     ]
+    },
+    {
+     "id": "B2-T12",
+     "name": "Farming Technology",
+     "subTopics": [
+      {
+       "id": "B2-T12-1",
+       "name": "genetically modified crops"
+      },
+      {
+       "id": "B2-T12-2",
+       "name": "vertical farming"
+      },
+      {
+       "id": "B2-T12-3",
+       "name": "pesticides"
+      },
+      {
+       "id": "B2-T12-4",
+       "name": "factory farming"
+      },
+      {
+       "id": "B2-T12-5",
+       "name": "irrigation systems"
+      }
+     ]
+    },
+    {
+     "id": "B2-T13",
+     "name": "Transport Solutions",
+     "subTopics": [
+      {
+       "id": "B2-T13-1",
+       "name": "electric vehicles"
+      },
+      {
+       "id": "B2-T13-2",
+       "name": "solutions to traffic congestion"
+      },
+      {
+       "id": "B2-T13-3",
+       "name": "high-speed rail"
+      },
+      {
+       "id": "B2-T13-4",
+       "name": "self-driving cars"
+      },
+      {
+       "id": "B2-T13-5",
+       "name": "road safety"
+      }
+     ]
+    },
+    {
+     "id": "B2-T14",
+     "name": "Tourism Impact",
+     "subTopics": [
+      {
+       "id": "B2-T14-1",
+       "name": "overtourism"
+      },
+      {
+       "id": "B2-T14-2",
+       "name": "ecotourism"
+      },
+      {
+       "id": "B2-T14-3",
+       "name": "voluntourism"
+      },
+      {
+       "id": "B2-T14-4",
+       "name": "protecting heritage sites"
+      },
+      {
+       "id": "B2-T14-5",
+       "name": "the history of package holidays"
+      }
+     ]
+    },
+    {
+     "id": "B2-T15",
+     "name": "World-changing Inventions",
+     "subTopics": [
+      {
+       "id": "B2-T15-1",
+       "name": "the printing press"
+      },
+      {
+       "id": "B2-T15-2",
+       "name": "the telephone"
+      },
+      {
+       "id": "B2-T15-3",
+       "name": "refrigeration"
+      },
+      {
+       "id": "B2-T15-4",
+       "name": "the history of the internet"
+      },
+      {
+       "id": "B2-T15-5",
+       "name": "the steam engine"
+      }
+     ]
+    },
+    {
+     "id": "B2-T16",
+     "name": "The Industrial Revolution",
+     "subTopics": [
+      {
+       "id": "B2-T16-1",
+       "name": "factories and workers"
+      },
+      {
+       "id": "B2-T16-2",
+       "name": "the rise of railways"
+      },
+      {
+       "id": "B2-T16-3",
+       "name": "cotton mills"
+      },
+      {
+       "id": "B2-T16-4",
+       "name": "cities in the industrial age"
+      },
+      {
+       "id": "B2-T16-5",
+       "name": "the end of hand-made goods"
+      }
+     ]
+    },
+    {
+     "id": "B2-T17",
+     "name": "Digital Technology",
+     "subTopics": [
+      {
+       "id": "B2-T17-1",
+       "name": "artificial intelligence in daily life"
+      },
+      {
+       "id": "B2-T17-2",
+       "name": "cybersecurity"
+      },
+      {
+       "id": "B2-T17-3",
+       "name": "3D printing"
+      },
+      {
+       "id": "B2-T17-4",
+       "name": "digital addiction"
+      },
+      {
+       "id": "B2-T17-5",
+       "name": "the internet of things"
+      }
+     ]
+    },
+    {
+     "id": "B2-T18",
+     "name": "Space Exploration",
+     "subTopics": [
+      {
+       "id": "B2-T18-1",
+       "name": "space tourism"
+      },
+      {
+       "id": "B2-T18-2",
+       "name": "Mars exploration"
+      },
+      {
+       "id": "B2-T18-3",
+       "name": "space junk"
+      },
+      {
+       "id": "B2-T18-4",
+       "name": "the space race"
+      },
+      {
+       "id": "B2-T18-5",
+       "name": "life on other planets"
+      }
+     ]
+    },
+    {
+     "id": "B2-T19",
+     "name": "Oceans",
+     "subTopics": [
+      {
+       "id": "B2-T19-1",
+       "name": "coral reefs"
+      },
+      {
+       "id": "B2-T19-2",
+       "name": "overfishing"
+      },
+      {
+       "id": "B2-T19-3",
+       "name": "ocean currents"
+      },
+      {
+       "id": "B2-T19-4",
+       "name": "desalination"
+      },
+      {
+       "id": "B2-T19-5",
+       "name": "water purification technology"
+      }
+     ]
+    },
+    {
+     "id": "B2-T20",
+     "name": "Natural Hazards",
+     "subTopics": [
+      {
+       "id": "B2-T20-1",
+       "name": "tsunamis"
+      },
+      {
+       "id": "B2-T20-2",
+       "name": "early warning systems"
+      },
+      {
+       "id": "B2-T20-3",
+       "name": "wildfires"
+      },
+      {
+       "id": "B2-T20-4",
+       "name": "landslides"
+      },
+      {
+       "id": "B2-T20-5",
+       "name": "droughts"
+      }
+     ]
+    },
+    {
+     "id": "B2-T21",
+     "name": "Population Change",
+     "subTopics": [
+      {
+       "id": "B2-T21-1",
+       "name": "ageing populations"
+      },
+      {
+       "id": "B2-T21-2",
+       "name": "falling birth rates"
+      },
+      {
+       "id": "B2-T21-3",
+       "name": "social mobility"
+      },
+      {
+       "id": "B2-T21-4",
+       "name": "gender equality"
+      },
+      {
+       "id": "B2-T21-5",
+       "name": "the role of charities"
+      }
+     ]
+    },
+    {
+     "id": "B2-T22",
+     "name": "Government and Society",
+     "subTopics": [
+      {
+       "id": "B2-T22-1",
+       "name": "emergency services"
+      },
+      {
+       "id": "B2-T22-2",
+       "name": "taxation"
+      },
+      {
+       "id": "B2-T22-3",
+       "name": "compulsory voting"
+      },
+      {
+       "id": "B2-T22-4",
+       "name": "state vs private schools"
+      },
+      {
+       "id": "B2-T22-5",
+       "name": "surveillance cameras"
+      }
+     ]
+    },
+    {
+     "id": "B2-T23",
+     "name": "Sport and Society",
+     "subTopics": [
+      {
+       "id": "B2-T23-1",
+       "name": "the history of the Olympic Games"
+      },
+      {
+       "id": "B2-T23-2",
+       "name": "sport and national identity"
+      },
+      {
+       "id": "B2-T23-3",
+       "name": "technology in sport"
+      },
+      {
+       "id": "B2-T23-4",
+       "name": "doping in sport"
+      },
+      {
+       "id": "B2-T23-5",
+       "name": "the growth of women's sport"
+      }
+     ]
+    },
+    {
+     "id": "B2-T24",
+     "name": "Arts and Culture",
+     "subTopics": [
+      {
+       "id": "B2-T24-1",
+       "name": "public funding for the arts"
+      },
+      {
+       "id": "B2-T24-2",
+       "name": "music and memory"
+      },
+      {
+       "id": "B2-T24-3",
+       "name": "the history of photography"
+      },
+      {
+       "id": "B2-T24-4",
+       "name": "digital art"
+      },
+      {
+       "id": "B2-T24-5",
+       "name": "art therapy"
+      }
+     ]
+    },
+    {
+     "id": "B2-T25",
+     "name": "Language Change",
+     "subTopics": [
+      {
+       "id": "B2-T25-1",
+       "name": "endangered languages"
+      },
+      {
+       "id": "B2-T25-2",
+       "name": "how children learn to read"
+      },
+      {
+       "id": "B2-T25-3",
+       "name": "the history of English"
+      },
+      {
+       "id": "B2-T25-4",
+       "name": "slang and language change"
+      },
+      {
+       "id": "B2-T25-5",
+       "name": "communication across cultures"
+      }
+     ]
+    },
+    {
+     "id": "B2-T26",
+     "name": "Everyday Psychology",
+     "subTopics": [
+      {
+       "id": "B2-T26-1",
+       "name": "happiness and money"
+      },
+      {
+       "id": "B2-T26-2",
+       "name": "introverts and extroverts"
+      },
+      {
+       "id": "B2-T26-3",
+       "name": "memory and ageing"
+      },
+      {
+       "id": "B2-T26-4",
+       "name": "optimism"
+      },
+      {
+       "id": "B2-T26-5",
+       "name": "risk-taking"
+      }
+     ]
+    },
+    {
+     "id": "B2-T27",
+     "name": "The Modern Economy",
+     "subTopics": [
+      {
+       "id": "B2-T27-1",
+       "name": "the sharing economy"
+      },
+      {
+       "id": "B2-T27-2",
+       "name": "cryptocurrency"
+      },
+      {
+       "id": "B2-T27-3",
+       "name": "microfinance"
+      },
+      {
+       "id": "B2-T27-4",
+       "name": "inflation"
+      },
+      {
+       "id": "B2-T27-5",
+       "name": "the minimum wage"
+      }
+     ]
+    },
+    {
+     "id": "B2-T28",
+     "name": "Science Breakthroughs",
+     "subTopics": [
+      {
+       "id": "B2-T28-1",
+       "name": "the scientific method"
+      },
+      {
+       "id": "B2-T28-2",
+       "name": "stem cells"
+      },
+      {
+       "id": "B2-T28-3",
+       "name": "the discovery of DNA"
+      },
+      {
+       "id": "B2-T28-4",
+       "name": "nanotechnology"
+      },
+      {
+       "id": "B2-T28-5",
+       "name": "scientific collaboration"
+      }
+     ]
+    },
+    {
+     "id": "B2-T29",
+     "name": "Everyday Ethics",
+     "subTopics": [
+      {
+       "id": "B2-T29-1",
+       "name": "animal testing"
+      },
+      {
+       "id": "B2-T29-2",
+       "name": "privacy online"
+      },
+      {
+       "id": "B2-T29-3",
+       "name": "fair trade"
+      },
+      {
+       "id": "B2-T29-4",
+       "name": "whistleblowing"
+      },
+      {
+       "id": "B2-T29-5",
+       "name": "moral dilemmas in medicine"
+      }
+     ]
+    },
+    {
+     "id": "B2-T30",
+     "name": "Cultural Change",
+     "subTopics": [
+      {
+       "id": "B2-T30-1",
+       "name": "preserving traditions"
+      },
+      {
+       "id": "B2-T30-2",
+       "name": "cultural globalisation"
+      },
+      {
+       "id": "B2-T30-3",
+       "name": "multiculturalism"
+      },
+      {
+       "id": "B2-T30-4",
+       "name": "food and cultural identity"
+      },
+      {
+       "id": "B2-T30-5",
+       "name": "festivals and the economy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "C1",
+   "band": "7.0–8.0",
+   "words": "380–450",
+   "mainTopics": [
+    {
+     "id": "C1-T01",
+     "name": "Behavioural Economics",
+     "subTopics": [
+      {
+       "id": "C1-T01-1",
+       "name": "loss aversion"
+      },
+      {
+       "id": "C1-T01-2",
+       "name": "choice overload"
+      },
+      {
+       "id": "C1-T01-3",
+       "name": "mental accounting"
+      },
+      {
+       "id": "C1-T01-4",
+       "name": "default options"
+      },
+      {
+       "id": "C1-T01-5",
+       "name": "the psychology of pricing"
+      }
+     ]
+    },
+    {
+     "id": "C1-T02",
+     "name": "Memory and Learning",
+     "subTopics": [
+      {
+       "id": "C1-T02-1",
+       "name": "the testing effect"
+      },
+      {
+       "id": "C1-T02-2",
+       "name": "spaced repetition"
+      },
+      {
+       "id": "C1-T02-3",
+       "name": "sleep and memory"
+      },
+      {
+       "id": "C1-T02-4",
+       "name": "false memories"
+      },
+      {
+       "id": "C1-T02-5",
+       "name": "motivation in learning"
+      }
+     ]
+    },
+    {
+     "id": "C1-T03",
+     "name": "Child Development",
+     "subTopics": [
+      {
+       "id": "C1-T03-1",
+       "name": "how children acquire language"
+      },
+      {
+       "id": "C1-T03-2",
+       "name": "play and learning"
+      },
+      {
+       "id": "C1-T03-3",
+       "name": "research on early childhood education"
+      },
+      {
+       "id": "C1-T03-4",
+       "name": "moral development in children"
+      },
+      {
+       "id": "C1-T03-5",
+       "name": "screen time and young children"
+      }
+     ]
+    },
+    {
+     "id": "C1-T04",
+     "name": "Neuroscience",
+     "subTopics": [
+      {
+       "id": "C1-T04-1",
+       "name": "neuroplasticity"
+      },
+      {
+       "id": "C1-T04-2",
+       "name": "the teenage brain"
+      },
+      {
+       "id": "C1-T04-3",
+       "name": "bilingualism and the brain"
+      },
+      {
+       "id": "C1-T04-4",
+       "name": "music and the brain"
+      },
+      {
+       "id": "C1-T04-5",
+       "name": "brain imaging"
+      }
+     ]
+    },
+    {
+     "id": "C1-T05",
+     "name": "Sleep Science",
+     "subTopics": [
+      {
+       "id": "C1-T05-1",
+       "name": "circadian rhythms"
+      },
+      {
+       "id": "C1-T05-2",
+       "name": "shift work and health"
+      },
+      {
+       "id": "C1-T05-3",
+       "name": "why we dream"
+      },
+      {
+       "id": "C1-T05-4",
+       "name": "sleep across cultures"
+      },
+      {
+       "id": "C1-T05-5",
+       "name": "the science of napping"
+      }
+     ]
+    },
+    {
+     "id": "C1-T06",
+     "name": "Archaeology",
+     "subTopics": [
+      {
+       "id": "C1-T06-1",
+       "name": "archaeology of ancient cities"
+      },
+      {
+       "id": "C1-T06-2",
+       "name": "underwater archaeology"
+      },
+      {
+       "id": "C1-T06-3",
+       "name": "dating ancient objects"
+      },
+      {
+       "id": "C1-T06-4",
+       "name": "lost civilisations"
+      },
+      {
+       "id": "C1-T06-5",
+       "name": "ancient trade routes"
+      }
+     ]
+    },
+    {
+     "id": "C1-T07",
+     "name": "Linguistics",
+     "subTopics": [
+      {
+       "id": "C1-T07-1",
+       "name": "reviving endangered languages"
+      },
+      {
+       "id": "C1-T07-2",
+       "name": "accents and identity"
+      },
+      {
+       "id": "C1-T07-3",
+       "name": "sign language as a full language"
+      },
+      {
+       "id": "C1-T07-4",
+       "name": "machine translation"
+      },
+      {
+       "id": "C1-T07-5",
+       "name": "the evolution of writing systems"
+      }
+     ]
+    },
+    {
+     "id": "C1-T08",
+     "name": "Globalisation",
+     "subTopics": [
+      {
+       "id": "C1-T08-1",
+       "name": "globalisation and local economies"
+      },
+      {
+       "id": "C1-T08-2",
+       "name": "trade and tariffs"
+      },
+      {
+       "id": "C1-T08-3",
+       "name": "global supply chains"
+      },
+      {
+       "id": "C1-T08-4",
+       "name": "multinational companies"
+      },
+      {
+       "id": "C1-T08-5",
+       "name": "outsourcing"
+      }
+     ]
+    },
+    {
+     "id": "C1-T09",
+     "name": "Marine Science",
+     "subTopics": [
+      {
+       "id": "C1-T09-1",
+       "name": "life in the deep sea"
+      },
+      {
+       "id": "C1-T09-2",
+       "name": "ocean acidification"
+      },
+      {
+       "id": "C1-T09-3",
+       "name": "marine protected areas"
+      },
+      {
+       "id": "C1-T09-4",
+       "name": "research on microplastics"
+      },
+      {
+       "id": "C1-T09-5",
+       "name": "whale communication"
+      }
+     ]
+    },
+    {
+     "id": "C1-T10",
+     "name": "Animal Cognition",
+     "subTopics": [
+      {
+       "id": "C1-T10-1",
+       "name": "animal intelligence"
+      },
+      {
+       "id": "C1-T10-2",
+       "name": "tool use in animals"
+      },
+      {
+       "id": "C1-T10-3",
+       "name": "why animals play"
+      },
+      {
+       "id": "C1-T10-4",
+       "name": "bird migration"
+      },
+      {
+       "id": "C1-T10-5",
+       "name": "animal emotions"
+      }
+     ]
+    },
+    {
+     "id": "C1-T11",
+     "name": "The Future of Work",
+     "subTopics": [
+      {
+       "id": "C1-T11-1",
+       "name": "the gig economy"
+      },
+      {
+       "id": "C1-T11-2",
+       "name": "automation and jobs"
+      },
+      {
+       "id": "C1-T11-3",
+       "name": "burnout"
+      },
+      {
+       "id": "C1-T11-4",
+       "name": "theories of workplace motivation"
+      },
+      {
+       "id": "C1-T11-5",
+       "name": "the history of the working week"
+      }
+     ]
+    },
+    {
+     "id": "C1-T12",
+     "name": "Medical Research",
+     "subTopics": [
+      {
+       "id": "C1-T12-1",
+       "name": "the placebo effect"
+      },
+      {
+       "id": "C1-T12-2",
+       "name": "antibiotic resistance"
+      },
+      {
+       "id": "C1-T12-3",
+       "name": "personalised medicine"
+      },
+      {
+       "id": "C1-T12-4",
+       "name": "pandemics in history"
+      },
+      {
+       "id": "C1-T12-5",
+       "name": "how clinical trials work"
+      }
+     ]
+    },
+    {
+     "id": "C1-T13",
+     "name": "Nutrition Science",
+     "subTopics": [
+      {
+       "id": "C1-T13-1",
+       "name": "the gut microbiome"
+      },
+      {
+       "id": "C1-T13-2",
+       "name": "food deserts in cities"
+      },
+      {
+       "id": "C1-T13-3",
+       "name": "controversies in nutrition science"
+      },
+      {
+       "id": "C1-T13-4",
+       "name": "the science of fermentation"
+      },
+      {
+       "id": "C1-T13-5",
+       "name": "the psychology of taste"
+      }
+     ]
+    },
+    {
+     "id": "C1-T14",
+     "name": "Mapping the World",
+     "subTopics": [
+      {
+       "id": "C1-T14-1",
+       "name": "the history of map-making"
+      },
+      {
+       "id": "C1-T14-2",
+       "name": "satellite mapping"
+      },
+      {
+       "id": "C1-T14-3",
+       "name": "the history of exploration"
+      },
+      {
+       "id": "C1-T14-4",
+       "name": "navigation before GPS"
+      },
+      {
+       "id": "C1-T14-5",
+       "name": "mapping the ocean floor"
+      }
+     ]
+    },
+    {
+     "id": "C1-T15",
+     "name": "Earth Science",
+     "subTopics": [
+      {
+       "id": "C1-T15-1",
+       "name": "volcanic eruptions and climate"
+      },
+      {
+       "id": "C1-T15-2",
+       "name": "plate tectonics"
+      },
+      {
+       "id": "C1-T15-3",
+       "name": "predicting earthquakes"
+      },
+      {
+       "id": "C1-T15-4",
+       "name": "disaster recovery"
+      },
+      {
+       "id": "C1-T15-5",
+       "name": "geothermal energy"
+      }
+     ]
+    },
+    {
+     "id": "C1-T16",
+     "name": "Ecosystems",
+     "subTopics": [
+      {
+       "id": "C1-T16-1",
+       "name": "the decline of insects"
+      },
+      {
+       "id": "C1-T16-2",
+       "name": "pollinators and crops"
+      },
+      {
+       "id": "C1-T16-3",
+       "name": "rewilding"
+      },
+      {
+       "id": "C1-T16-4",
+       "name": "biodiversity loss"
+      },
+      {
+       "id": "C1-T16-5",
+       "name": "keystone species"
+      }
+     ]
+    },
+    {
+     "id": "C1-T17",
+     "name": "Urban Science",
+     "subTopics": [
+      {
+       "id": "C1-T17-1",
+       "name": "urban heat islands"
+      },
+      {
+       "id": "C1-T17-2",
+       "name": "walkable cities"
+      },
+      {
+       "id": "C1-T17-3",
+       "name": "urban loneliness"
+      },
+      {
+       "id": "C1-T17-4",
+       "name": "cities and biodiversity"
+      },
+      {
+       "id": "C1-T17-5",
+       "name": "the history of urban planning"
+      }
+     ]
+    },
+    {
+     "id": "C1-T18",
+     "name": "Decision Making",
+     "subTopics": [
+      {
+       "id": "C1-T18-1",
+       "name": "decision-making under uncertainty"
+      },
+      {
+       "id": "C1-T18-2",
+       "name": "cognitive biases"
+      },
+      {
+       "id": "C1-T18-3",
+       "name": "crowd behaviour"
+      },
+      {
+       "id": "C1-T18-4",
+       "name": "emotional intelligence"
+      },
+      {
+       "id": "C1-T18-5",
+       "name": "nature and nurture"
+      }
+     ]
+    },
+    {
+     "id": "C1-T19",
+     "name": "Happiness Research",
+     "subTopics": [
+      {
+       "id": "C1-T19-1",
+       "name": "measuring happiness"
+      },
+      {
+       "id": "C1-T19-2",
+       "name": "gratitude research"
+      },
+      {
+       "id": "C1-T19-3",
+       "name": "the hedonic treadmill"
+      },
+      {
+       "id": "C1-T19-4",
+       "name": "social connection and health"
+      },
+      {
+       "id": "C1-T19-5",
+       "name": "happiness across cultures"
+      }
+     ]
+    },
+    {
+     "id": "C1-T20",
+     "name": "Time and Calendars",
+     "subTopics": [
+      {
+       "id": "C1-T20-1",
+       "name": "the history of timekeeping"
+      },
+      {
+       "id": "C1-T20-2",
+       "name": "the history of calendars"
+      },
+      {
+       "id": "C1-T20-3",
+       "name": "atomic clocks"
+      },
+      {
+       "id": "C1-T20-4",
+       "name": "time zones"
+      },
+      {
+       "id": "C1-T20-5",
+       "name": "how cultures see time"
+      }
+     ]
+    },
+    {
+     "id": "C1-T21",
+     "name": "Climate Science",
+     "subTopics": [
+      {
+       "id": "C1-T21-1",
+       "name": "melting glaciers"
+      },
+      {
+       "id": "C1-T21-2",
+       "name": "how climate models work"
+      },
+      {
+       "id": "C1-T21-3",
+       "name": "climate and extreme weather"
+      },
+      {
+       "id": "C1-T21-4",
+       "name": "carbon capture"
+      },
+      {
+       "id": "C1-T21-5",
+       "name": "what ice cores tell us"
+      }
+     ]
+    },
+    {
+     "id": "C1-T22",
+     "name": "Persuasion and Media",
+     "subTopics": [
+      {
+       "id": "C1-T22-1",
+       "name": "echo chambers"
+      },
+      {
+       "id": "C1-T22-2",
+       "name": "the psychology of persuasion"
+      },
+      {
+       "id": "C1-T22-3",
+       "name": "research on misinformation"
+      },
+      {
+       "id": "C1-T22-4",
+       "name": "media ownership"
+      },
+      {
+       "id": "C1-T22-5",
+       "name": "public service broadcasting"
+      }
+     ]
+    },
+    {
+     "id": "C1-T23",
+     "name": "Art and Creativity",
+     "subTopics": [
+      {
+       "id": "C1-T23-1",
+       "name": "art forgery"
+      },
+      {
+       "id": "C1-T23-2",
+       "name": "the economics of the art market"
+      },
+      {
+       "id": "C1-T23-3",
+       "name": "returning cultural treasures"
+      },
+      {
+       "id": "C1-T23-4",
+       "name": "research on creativity"
+      },
+      {
+       "id": "C1-T23-5",
+       "name": "museums in the digital age"
+      }
+     ]
+    },
+    {
+     "id": "C1-T24",
+     "name": "How Science Works",
+     "subTopics": [
+      {
+       "id": "C1-T24-1",
+       "name": "citizen science"
+      },
+      {
+       "id": "C1-T24-2",
+       "name": "peer review"
+      },
+      {
+       "id": "C1-T24-3",
+       "name": "serendipity in discovery"
+      },
+      {
+       "id": "C1-T24-4",
+       "name": "big data in science"
+      },
+      {
+       "id": "C1-T24-5",
+       "name": "new materials science"
+      }
+     ]
+    },
+    {
+     "id": "C1-T25",
+     "name": "Energy Futures",
+     "subTopics": [
+      {
+       "id": "C1-T25-1",
+       "name": "energy storage and batteries"
+      },
+      {
+       "id": "C1-T25-2",
+       "name": "smart grids"
+      },
+      {
+       "id": "C1-T25-3",
+       "name": "fusion energy research"
+      },
+      {
+       "id": "C1-T25-4",
+       "name": "the economics of energy subsidies"
+      },
+      {
+       "id": "C1-T25-5",
+       "name": "the history of coal"
+      }
+     ]
+    },
+    {
+     "id": "C1-T26",
+     "name": "Agricultural Science",
+     "subTopics": [
+      {
+       "id": "C1-T26-1",
+       "name": "precision agriculture"
+      },
+      {
+       "id": "C1-T26-2",
+       "name": "soil health"
+      },
+      {
+       "id": "C1-T26-3",
+       "name": "the Green Revolution"
+      },
+      {
+       "id": "C1-T26-4",
+       "name": "lab-grown meat"
+      },
+      {
+       "id": "C1-T26-5",
+       "name": "drought-resistant crops"
+      }
+     ]
+    },
+    {
+     "id": "C1-T27",
+     "name": "Astronomy",
+     "subTopics": [
+      {
+       "id": "C1-T27-1",
+       "name": "exoplanets"
+      },
+      {
+       "id": "C1-T27-2",
+       "name": "black holes"
+      },
+      {
+       "id": "C1-T27-3",
+       "name": "the history of astronomy"
+      },
+      {
+       "id": "C1-T27-4",
+       "name": "space weather"
+      },
+      {
+       "id": "C1-T27-5",
+       "name": "mining asteroids"
+      }
+     ]
+    },
+    {
+     "id": "C1-T28",
+     "name": "Public Policy",
+     "subTopics": [
+      {
+       "id": "C1-T28-1",
+       "name": "nudge policies"
+      },
+      {
+       "id": "C1-T28-2",
+       "name": "e-government"
+      },
+      {
+       "id": "C1-T28-3",
+       "name": "public-private partnerships"
+      },
+      {
+       "id": "C1-T28-4",
+       "name": "evidence-based policy"
+      },
+      {
+       "id": "C1-T28-5",
+       "name": "regulating big tech"
+      }
+     ]
+    },
+    {
+     "id": "C1-T29",
+     "name": "Moral Psychology",
+     "subTopics": [
+      {
+       "id": "C1-T29-1",
+       "name": "the psychology of moral choices"
+      },
+      {
+       "id": "C1-T29-2",
+       "name": "virtue ethics"
+      },
+      {
+       "id": "C1-T29-3",
+       "name": "utilitarianism"
+      },
+      {
+       "id": "C1-T29-4",
+       "name": "cultural differences in morality"
+      },
+      {
+       "id": "C1-T29-5",
+       "name": "the ethics of genetic testing"
+      }
+     ]
+    },
+    {
+     "id": "C1-T30",
+     "name": "Social Trust",
+     "subTopics": [
+      {
+       "id": "C1-T30-1",
+       "name": "trust in institutions"
+      },
+      {
+       "id": "C1-T30-2",
+       "name": "the demographic transition"
+      },
+      {
+       "id": "C1-T30-3",
+       "name": "inequality and health"
+      },
+      {
+       "id": "C1-T30-4",
+       "name": "civic participation"
+      },
+      {
+       "id": "C1-T30-5",
+       "name": "intergenerational living"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "C2",
+   "band": "8.5–9.0",
+   "words": "480–600",
+   "mainTopics": [
+    {
+     "id": "C2-T01",
+     "name": "Philosophy of Science",
+     "subTopics": [
+      {
+       "id": "C2-T01-1",
+       "name": "falsifiability"
+      },
+      {
+       "id": "C2-T01-2",
+       "name": "paradigm shifts"
+      },
+      {
+       "id": "C2-T01-3",
+       "name": "the replication crisis"
+      },
+      {
+       "id": "C2-T01-4",
+       "name": "scientific realism"
+      },
+      {
+       "id": "C2-T01-5",
+       "name": "the demarcation problem"
+      }
+     ]
+    },
+    {
+     "id": "C2-T02",
+     "name": "Consciousness",
+     "subTopics": [
+      {
+       "id": "C2-T02-1",
+       "name": "theories of consciousness"
+      },
+      {
+       "id": "C2-T02-2",
+       "name": "the hard problem of consciousness"
+      },
+      {
+       "id": "C2-T02-3",
+       "name": "animal consciousness"
+      },
+      {
+       "id": "C2-T02-4",
+       "name": "machine consciousness"
+      },
+      {
+       "id": "C2-T02-5",
+       "name": "the unity of experience"
+      }
+     ]
+    },
+    {
+     "id": "C2-T03",
+     "name": "Free Will",
+     "subTopics": [
+      {
+       "id": "C2-T03-1",
+       "name": "free will and neuroscience"
+      },
+      {
+       "id": "C2-T03-2",
+       "name": "determinism"
+      },
+      {
+       "id": "C2-T03-3",
+       "name": "moral responsibility"
+      },
+      {
+       "id": "C2-T03-4",
+       "name": "compatibilism"
+      },
+      {
+       "id": "C2-T03-5",
+       "name": "the illusion of choice"
+      }
+     ]
+    },
+    {
+     "id": "C2-T04",
+     "name": "Evolutionary Thought",
+     "subTopics": [
+      {
+       "id": "C2-T04-1",
+       "name": "debates in evolutionary psychology"
+      },
+      {
+       "id": "C2-T04-2",
+       "name": "convergent evolution"
+      },
+      {
+       "id": "C2-T04-3",
+       "name": "gradual vs sudden evolutionary change"
+      },
+      {
+       "id": "C2-T04-4",
+       "name": "the evolution of cooperation"
+      },
+      {
+       "id": "C2-T04-5",
+       "name": "cultural evolution"
+      }
+     ]
+    },
+    {
+     "id": "C2-T05",
+     "name": "Game Theory",
+     "subTopics": [
+      {
+       "id": "C2-T05-1",
+       "name": "game theory and cooperation"
+      },
+      {
+       "id": "C2-T05-2",
+       "name": "the prisoner's dilemma"
+      },
+      {
+       "id": "C2-T05-3",
+       "name": "the tragedy of the commons"
+      },
+      {
+       "id": "C2-T05-4",
+       "name": "evolutionary game theory"
+      },
+      {
+       "id": "C2-T05-5",
+       "name": "trust games"
+      }
+     ]
+    },
+    {
+     "id": "C2-T06",
+     "name": "Ethics of Technology",
+     "subTopics": [
+      {
+       "id": "C2-T06-1",
+       "name": "the ethics of AI decision-making"
+      },
+      {
+       "id": "C2-T06-2",
+       "name": "human enhancement"
+      },
+      {
+       "id": "C2-T06-3",
+       "name": "surveillance capitalism"
+      },
+      {
+       "id": "C2-T06-4",
+       "name": "the singularity debate"
+      },
+      {
+       "id": "C2-T06-5",
+       "name": "technological determinism"
+      }
+     ]
+    },
+    {
+     "id": "C2-T07",
+     "name": "Bioethics",
+     "subTopics": [
+      {
+       "id": "C2-T07-1",
+       "name": "the ethics of gene editing"
+      },
+      {
+       "id": "C2-T07-2",
+       "name": "the de-extinction debate"
+      },
+      {
+       "id": "C2-T07-3",
+       "name": "defining health and disease"
+      },
+      {
+       "id": "C2-T07-4",
+       "name": "the future of human longevity"
+      },
+      {
+       "id": "C2-T07-5",
+       "name": "the medicalisation of everyday life"
+      }
+     ]
+    },
+    {
+     "id": "C2-T08",
+     "name": "Language and Mind",
+     "subTopics": [
+      {
+       "id": "C2-T08-1",
+       "name": "theories of the origin of language"
+      },
+      {
+       "id": "C2-T08-2",
+       "name": "linguistic relativity"
+      },
+      {
+       "id": "C2-T08-3",
+       "name": "the universal grammar debate"
+      },
+      {
+       "id": "C2-T08-4",
+       "name": "the philosophy of meaning"
+      },
+      {
+       "id": "C2-T08-5",
+       "name": "language and power"
+      }
+     ]
+    },
+    {
+     "id": "C2-T09",
+     "name": "Anthropology",
+     "subTopics": [
+      {
+       "id": "C2-T09-1",
+       "name": "the anthropology of gift exchange"
+      },
+      {
+       "id": "C2-T09-2",
+       "name": "ritual and myth"
+      },
+      {
+       "id": "C2-T09-3",
+       "name": "invented traditions"
+      },
+      {
+       "id": "C2-T09-4",
+       "name": "cultural relativism"
+      },
+      {
+       "id": "C2-T09-5",
+       "name": "hybrid cultures in a global world"
+      }
+     ]
+    },
+    {
+     "id": "C2-T10",
+     "name": "History of Ideas",
+     "subTopics": [
+      {
+       "id": "C2-T10-1",
+       "name": "the Enlightenment and its legacy"
+      },
+      {
+       "id": "C2-T10-2",
+       "name": "the philosophy of history"
+      },
+      {
+       "id": "C2-T10-3",
+       "name": "the great divergence debate"
+      },
+      {
+       "id": "C2-T10-4",
+       "name": "collective memory"
+      },
+      {
+       "id": "C2-T10-5",
+       "name": "technology and historical change"
+      }
+     ]
+    },
+    {
+     "id": "C2-T11",
+     "name": "Economic Theory",
+     "subTopics": [
+      {
+       "id": "C2-T11-1",
+       "name": "theories of economic inequality"
+      },
+      {
+       "id": "C2-T11-2",
+       "name": "measuring wellbeing beyond GDP"
+      },
+      {
+       "id": "C2-T11-3",
+       "name": "the limits of rational choice"
+      },
+      {
+       "id": "C2-T11-4",
+       "name": "the ethics of markets"
+      },
+      {
+       "id": "C2-T11-5",
+       "name": "degrowth economics"
+      }
+     ]
+    },
+    {
+     "id": "C2-T12",
+     "name": "Physics and Reality",
+     "subTopics": [
+      {
+       "id": "C2-T12-1",
+       "name": "the nature of time"
+      },
+      {
+       "id": "C2-T12-2",
+       "name": "the dark matter debate"
+      },
+      {
+       "id": "C2-T12-3",
+       "name": "the origin of the universe"
+      },
+      {
+       "id": "C2-T12-4",
+       "name": "the Fermi paradox"
+      },
+      {
+       "id": "C2-T12-5",
+       "name": "quantum uncertainty explained"
+      }
+     ]
+    },
+    {
+     "id": "C2-T13",
+     "name": "Deep History of Earth",
+     "subTopics": [
+      {
+       "id": "C2-T13-1",
+       "name": "hypotheses on the origin of life"
+      },
+      {
+       "id": "C2-T13-2",
+       "name": "the origin of water on Earth"
+      },
+      {
+       "id": "C2-T13-3",
+       "name": "mass extinctions"
+      },
+      {
+       "id": "C2-T13-4",
+       "name": "deep time in geology"
+      },
+      {
+       "id": "C2-T13-5",
+       "name": "the thermodynamics of life"
+      }
+     ]
+    },
+    {
+     "id": "C2-T14",
+     "name": "Mathematics and Logic",
+     "subTopics": [
+      {
+       "id": "C2-T14-1",
+       "name": "the philosophy of mathematics"
+      },
+      {
+       "id": "C2-T14-2",
+       "name": "the concept of infinity"
+      },
+      {
+       "id": "C2-T14-3",
+       "name": "mathematical beauty"
+      },
+      {
+       "id": "C2-T14-4",
+       "name": "the history of zero"
+      },
+      {
+       "id": "C2-T14-5",
+       "name": "paradoxes in logic"
+      }
+     ]
+    },
+    {
+     "id": "C2-T15",
+     "name": "Political Philosophy",
+     "subTopics": [
+      {
+       "id": "C2-T15-1",
+       "name": "theories of democracy"
+      },
+      {
+       "id": "C2-T15-2",
+       "name": "the social contract"
+      },
+      {
+       "id": "C2-T15-3",
+       "name": "the limits of state power"
+      },
+      {
+       "id": "C2-T15-4",
+       "name": "the technocracy debate"
+      },
+      {
+       "id": "C2-T15-5",
+       "name": "global governance"
+      }
+     ]
+    },
+    {
+     "id": "C2-T16",
+     "name": "Theories of Justice",
+     "subTopics": [
+      {
+       "id": "C2-T16-1",
+       "name": "justice as fairness"
+      },
+      {
+       "id": "C2-T16-2",
+       "name": "moral relativism"
+      },
+      {
+       "id": "C2-T16-3",
+       "name": "duties to future generations"
+      },
+      {
+       "id": "C2-T16-4",
+       "name": "population ethics"
+      },
+      {
+       "id": "C2-T16-5",
+       "name": "the meritocracy debate"
+      }
+     ]
+    },
+    {
+     "id": "C2-T17",
+     "name": "The Self",
+     "subTopics": [
+      {
+       "id": "C2-T17-1",
+       "name": "the nature of personal identity"
+      },
+      {
+       "id": "C2-T17-2",
+       "name": "the extended mind thesis"
+      },
+      {
+       "id": "C2-T17-3",
+       "name": "theories of intelligence"
+      },
+      {
+       "id": "C2-T17-4",
+       "name": "the science of emotions"
+      },
+      {
+       "id": "C2-T17-5",
+       "name": "the self in different cultures"
+      }
+     ]
+    },
+    {
+     "id": "C2-T18",
+     "name": "Aesthetics",
+     "subTopics": [
+      {
+       "id": "C2-T18-1",
+       "name": "what counts as art"
+      },
+      {
+       "id": "C2-T18-2",
+       "name": "beauty in philosophy"
+      },
+      {
+       "id": "C2-T18-3",
+       "name": "authenticity in art"
+      },
+      {
+       "id": "C2-T18-4",
+       "name": "art and censorship"
+      },
+      {
+       "id": "C2-T18-5",
+       "name": "the origins of music"
+      }
+     ]
+    },
+    {
+     "id": "C2-T19",
+     "name": "Media and Truth",
+     "subTopics": [
+      {
+       "id": "C2-T19-1",
+       "name": "the economics of attention"
+      },
+      {
+       "id": "C2-T19-2",
+       "name": "propaganda and democracy"
+      },
+      {
+       "id": "C2-T19-3",
+       "name": "media and the construction of reality"
+      },
+      {
+       "id": "C2-T19-4",
+       "name": "free speech online"
+      },
+      {
+       "id": "C2-T19-5",
+       "name": "truth in journalism"
+      }
+     ]
+    },
+    {
+     "id": "C2-T20",
+     "name": "Environmental Philosophy",
+     "subTopics": [
+      {
+       "id": "C2-T20-1",
+       "name": "the ethics of geoengineering"
+      },
+      {
+       "id": "C2-T20-2",
+       "name": "climate justice"
+      },
+      {
+       "id": "C2-T20-3",
+       "name": "the Anthropocene debate"
+      },
+      {
+       "id": "C2-T20-4",
+       "name": "discounting the future"
+      },
+      {
+       "id": "C2-T20-5",
+       "name": "the rights of nature"
+      }
+     ]
+    },
+    {
+     "id": "C2-T21",
+     "name": "Animal Ethics",
+     "subTopics": [
+      {
+       "id": "C2-T21-1",
+       "name": "the philosophy of animal rights"
+      },
+      {
+       "id": "C2-T21-2",
+       "name": "the ethics of keeping animals in zoos"
+      },
+      {
+       "id": "C2-T21-3",
+       "name": "the ethics of eating meat"
+      },
+      {
+       "id": "C2-T21-4",
+       "name": "animals in research ethics"
+      },
+      {
+       "id": "C2-T21-5",
+       "name": "the value of species"
+      }
+     ]
+    },
+    {
+     "id": "C2-T22",
+     "name": "Urban Theory",
+     "subTopics": [
+      {
+       "id": "C2-T22-1",
+       "name": "the right to the city"
+      },
+      {
+       "id": "C2-T22-2",
+       "name": "the 15-minute city debate"
+      },
+      {
+       "id": "C2-T22-3",
+       "name": "cities as complex systems"
+      },
+      {
+       "id": "C2-T22-4",
+       "name": "shrinking cities"
+      },
+      {
+       "id": "C2-T22-5",
+       "name": "the city in modern thought"
+      }
+     ]
+    },
+    {
+     "id": "C2-T23",
+     "name": "Work and Leisure",
+     "subTopics": [
+      {
+       "id": "C2-T23-1",
+       "name": "the meaning of work"
+      },
+      {
+       "id": "C2-T23-2",
+       "name": "universal basic income"
+      },
+      {
+       "id": "C2-T23-3",
+       "name": "post-work society"
+      },
+      {
+       "id": "C2-T23-4",
+       "name": "the sociology of professions"
+      },
+      {
+       "id": "C2-T23-5",
+       "name": "the ethics of leisure"
+      }
+     ]
+    },
+    {
+     "id": "C2-T24",
+     "name": "Critiques of Consumerism",
+     "subTopics": [
+      {
+       "id": "C2-T24-1",
+       "name": "consumerism and identity"
+      },
+      {
+       "id": "C2-T24-2",
+       "name": "the critique of materialism"
+      },
+      {
+       "id": "C2-T24-3",
+       "name": "the ethics of advertising desire"
+      },
+      {
+       "id": "C2-T24-4",
+       "name": "the sociology of luxury"
+      },
+      {
+       "id": "C2-T24-5",
+       "name": "status competition"
+      }
+     ]
+    },
+    {
+     "id": "C2-T25",
+     "name": "Food and Civilisation",
+     "subTopics": [
+      {
+       "id": "C2-T25-1",
+       "name": "food sovereignty"
+      },
+      {
+       "id": "C2-T25-2",
+       "name": "the anthropology of shared meals"
+      },
+      {
+       "id": "C2-T25-3",
+       "name": "the evolution of human cooking"
+      },
+      {
+       "id": "C2-T25-4",
+       "name": "nutrition policy and evidence"
+      },
+      {
+       "id": "C2-T25-5",
+       "name": "the Malthusian debate"
+      }
+     ]
+    },
+    {
+     "id": "C2-T26",
+     "name": "Origins of Farming",
+     "subTopics": [
+      {
+       "id": "C2-T26-1",
+       "name": "the origins of agriculture"
+      },
+      {
+       "id": "C2-T26-2",
+       "name": "domestication and co-evolution"
+      },
+      {
+       "id": "C2-T26-3",
+       "name": "food systems and planetary boundaries"
+      },
+      {
+       "id": "C2-T26-4",
+       "name": "agricultural trade policy"
+      },
+      {
+       "id": "C2-T26-5",
+       "name": "land and human settlement"
+      }
+     ]
+    },
+    {
+     "id": "C2-T27",
+     "name": "Sport and Philosophy",
+     "subTopics": [
+      {
+       "id": "C2-T27-1",
+       "name": "sport and nationalism"
+      },
+      {
+       "id": "C2-T27-2",
+       "name": "the philosophy of fair play"
+      },
+      {
+       "id": "C2-T27-3",
+       "name": "genetics and athletic ability"
+      },
+      {
+       "id": "C2-T27-4",
+       "name": "the commodification of sport"
+      },
+      {
+       "id": "C2-T27-5",
+       "name": "play in human evolution"
+      }
+     ]
+    },
+    {
+     "id": "C2-T28",
+     "name": "Mobility Theory",
+     "subTopics": [
+      {
+       "id": "C2-T28-1",
+       "name": "the political economy of the car"
+      },
+      {
+       "id": "C2-T28-2",
+       "name": "induced demand theory"
+      },
+      {
+       "id": "C2-T28-3",
+       "name": "mobility and modernity"
+      },
+      {
+       "id": "C2-T28-4",
+       "name": "transport and social exclusion"
+      },
+      {
+       "id": "C2-T28-5",
+       "name": "the ethics of autonomous vehicles"
+      }
+     ]
+    },
+    {
+     "id": "C2-T29",
+     "name": "Social Theory",
+     "subTopics": [
+      {
+       "id": "C2-T29-1",
+       "name": "theories of social class"
+      },
+      {
+       "id": "C2-T29-2",
+       "name": "social capital theory"
+      },
+      {
+       "id": "C2-T29-3",
+       "name": "the welfare state"
+      },
+      {
+       "id": "C2-T29-4",
+       "name": "the network society"
+      },
+      {
+       "id": "C2-T29-5",
+       "name": "individualism and collectivism"
+      }
+     ]
+    },
+    {
+     "id": "C2-T30",
+     "name": "Risk and Uncertainty",
+     "subTopics": [
+      {
+       "id": "C2-T30-1",
+       "name": "risk perception"
+      },
+      {
+       "id": "C2-T30-2",
+       "name": "the precautionary principle"
+      },
+      {
+       "id": "C2-T30-3",
+       "name": "black swan events"
+      },
+      {
+       "id": "C2-T30-4",
+       "name": "trust in expert knowledge"
+      },
+      {
+       "id": "C2-T30-5",
+       "name": "forecasting the future"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

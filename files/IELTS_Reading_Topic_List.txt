@@ -1,0 +1,194 @@
+IELTS READING TOPIC LIST
+Each level has its own 30 main topics with 5 sub-topics each. Insert only the block of the learner's level into {{levelTopics}}.
+
+===== A1 (IELTS 0.0–2.0) =====
+A1-T01 My Home: my bedroom; my house; rooms in a house; my desk; cleaning my room
+A1-T02 My School: my classroom; my school bag; my teacher; break time; my school day
+A1-T03 Food: breakfast; my favourite food; my lunch box; noodles and rice; sweets and cakes
+A1-T04 Fruit and Vegetables: fruit I like; vegetables at the market; mangoes; making a salad; colours of fruit
+A1-T05 Drinks: water every day; milk; fruit juice; bubble tea; hot and cold drinks
+A1-T06 Pets: my cat; my dog; a fish tank; feeding a pet; a pet rabbit
+A1-T07 Farm Animals: cows and milk; chickens and eggs; ducks on a pond; a buffalo; pigs on a farm
+A1-T08 Wild Animals: elephants; monkeys; tigers; birds in the sky; animals at the zoo
+A1-T09 Weather: a sunny day; a rainy day; the wind; hot weather; clouds
+A1-T10 Seasons: summer; winter; the rainy season; spring flowers; autumn leaves
+A1-T11 Clothes: my school uniform; clothes for rain; my favourite T-shirt; shoes; hats
+A1-T12 Colours and Shapes: my favourite colour; shapes around me; colours of the rainbow; a red balloon; circles and squares
+A1-T13 My Body: my face; hands and feet; eyes and ears; growing taller; brushing my teeth
+A1-T14 Staying Healthy: washing my hands; sleeping well; going to the doctor; eating healthy food; catching a cold
+A1-T15 Daily Routine: getting up; going to bed; my morning; after school; my Sunday
+A1-T16 Hobbies: drawing; reading comics; playing chess; collecting stickers; flying a kite
+A1-T17 Sports: playing football; swimming; running; playing badminton; riding a bike
+A1-T18 Toys and Games: my favourite toy; board games; video games; a doll; building blocks
+A1-T19 Music: songs I like; singing; a guitar; a piano; music class
+A1-T20 My Town: shops in my town; a park; my street; a bridge; the river in town
+A1-T21 Shopping: at the supermarket; buying shoes; a bookshop; a toy shop; prices
+A1-T22 Transport: going to school; a bus; a train; a motorbike; an aeroplane
+A1-T23 Places to Go: the beach; the cinema; the library; the swimming pool; a playground
+A1-T24 Friends: my best friend; playing with friends; a new friend; sharing with friends; friends at school
+A1-T25 Birthdays and Parties: my birthday; a birthday cake; presents; a party game; party food
+A1-T26 Festivals: Tet; the Mid-Autumn Festival; lucky money; lanterns; New Year fireworks
+A1-T27 Jobs: a teacher; a doctor; a farmer; a police officer; a cook
+A1-T28 Nature: trees; flowers; mountains; the sea; the forest
+A1-T29 Sky and Space: the sun; the moon; stars; planets; an astronaut
+A1-T30 Technology at Home: my phone; the TV; a computer; a robot toy; taking photos
+
+===== A2 (IELTS 2.5–3.5) =====
+A2-T01 Holidays: a beach holiday; a trip to the mountains; packing for a trip; a hotel stay; holiday photos
+A2-T02 Travel Abroad: visiting Singapore; at the airport; travelling by plane; a famous landmark; buying souvenirs
+A2-T03 Camping and Outdoors: a camping trip; a picnic in the park; hiking; a night under the stars; a campfire
+A2-T04 Eating Out: at a restaurant; street food; a café; ordering food; fast food
+A2-T05 Cooking: cooking a simple meal; making pho; baking bread; a cooking class; following a recipe
+A2-T06 Health Habits: drinking enough water; walking every day; healthy snacks; a visit to the dentist; staying fit
+A2-T07 Feelings: being nervous before a test; feeling homesick; being tired; keeping calm; feeling proud
+A2-T08 School Life: a school club; a school trip; exams; my favourite lesson; school rules
+A2-T09 Learning English: learning new words; speaking practice; an English club; watching films in English; a language app
+A2-T10 Part-time Jobs: a summer job; working in a shop; a job interview; a café job; helping at a market stall
+A2-T11 Money: saving money; a piggy bank; spending wisely; a bank; prices then and now
+A2-T12 Buying and Selling: online shopping; a night market; sales and discounts; buying a present; a shopping centre
+A2-T13 Sports Events: a school sports day; a football match; a fun run; a swimming race; a famous athlete
+A2-T14 Free-time Activities: learning the guitar; photography; gardening; dancing; making videos
+A2-T15 Entertainment: going to the cinema; a music concert; a TV quiz show; a magic show; a comedy film
+A2-T16 Social Media: posting photos; video calls; a famous YouTuber; emojis; messaging apps
+A2-T17 Neighbourhood: my neighbours; a local market; the local library; a new café; a community event
+A2-T18 City and Countryside: life in a village; a big city; a weekend in the countryside; a city at night; rice fields
+A2-T19 Public Transport: taking the bus; the metro; a taxi ride; a long train journey; a ferry trip
+A2-T20 Celebrations: a wedding; a graduation day; Christmas in Vietnam; Teachers' Day; a surprise party
+A2-T21 Customs Around the World: greetings in other countries; table manners; gifts in other cultures; traditional clothes; festivals abroad
+A2-T22 Wild Weather: a big storm; thunder and lightning; a flood in a village; a hot summer; a typhoon warning
+A2-T23 Animal Care: looking after a dog; feeding ducks; a wildlife park; animals in winter; an aquarium visit
+A2-T24 Green Habits: saving water at home; switching off lights; recycling bottles; a clean-up day at the beach; planting a tree
+A2-T25 Science Around Us: how plants grow; a science fair; simple experiments; the water cycle; a science museum
+A2-T26 Long Ago: life 100 years ago; ancient Egypt; the first plane; old toys; a history museum
+A2-T27 Famous People: a famous scientist; a famous explorer; a singer I like; a sports star; a famous inventor
+A2-T28 Communication: writing a letter; speaking on the phone; sign language; postcards; a school newspaper
+A2-T29 Rules and Safety: rules in my town; road safety for children; emergency numbers; fire safety; swimming safety
+A2-T30 Helping Others: a charity day; helping a stranger; volunteering at school; a kind neighbour; donating books
+
+===== B1 (IELTS 4.0–5.0) =====
+B1-T01 Recycling and Waste: recycling at home; plastic bags; food waste at school; second-hand shops; litter in parks
+B1-T02 Pollution: air pollution in cities; noise pollution; plastic in rivers; light pollution; dirty beaches
+B1-T03 Healthy Lifestyles: fast food and health; sleep and teenagers; sugar in drinks; walking for health; screen time
+B1-T04 Study Habits: homework habits; school uniforms; studying abroad; gap years; online homework tools
+B1-T05 Teens and Technology: teenagers and smartphones; online games; smart watches; apps for learning; video chatting with friends
+B1-T06 Work and Careers: working from home; choosing a career; unusual jobs; teamwork at work; starting a small business
+B1-T07 Tourism: tourism in a small town; budget travel; backpacking; travelling alone; youth hostels
+B1-T08 City Life: public parks; city life vs country life; street markets; smart cities; bike lanes
+B1-T09 Transport Choices: cycling in cities; electric scooters; car sharing; traffic jams; motorbikes in Asia
+B1-T10 Animals and People: the role of zoos; pets and their owners; animal rescue centres; animals in cities; working dogs
+B1-T11 Food Around the World: coffee culture; the history of chocolate; street food in Asia; vegetarian diets; spices
+B1-T12 Sport and Teamwork: team sports; extreme sports; e-sports; sport for older people; school sports clubs
+B1-T13 Arts and Crafts: learning a musical instrument; street art; film festivals; traditional crafts; museums today
+B1-T14 Media Today: advertising on TV; fake news; podcasts; newspapers today; celebrities and young people
+B1-T15 Shopping Habits: shopping malls; brand names; online vs in-store shopping; packaging; loyalty cards
+B1-T16 Money Habits: the history of money; credit cards; saving vs spending; young people and money; tipping around the world
+B1-T17 Inventions: the invention of paper; famous inventors; the history of the bicycle; the light bulb; the history of the postal service
+B1-T18 History and Heritage: the Silk Road; old castles; the history of tea; ancient Rome; world heritage sites
+B1-T19 Languages: learning languages online; body language; English as a global language; dialects; texting language
+B1-T20 Behaviour: habits and how to change them; shyness; the benefits of laughter; why we procrastinate; colour and mood
+B1-T21 Festivals and Traditions: festivals around the world; traditional games; national dress; gift-giving customs; wedding traditions
+B1-T22 The Solar System: the planets; satellites; becoming an astronaut; telescopes; the moon landing
+B1-T23 Energy at Home: saving energy; wind farms; energy-saving light bulbs; where electricity comes from; solar panels
+B1-T24 Water: water shortages; clean drinking water; bottled water; fishing villages; lighthouses
+B1-T25 Farming: organic food; urban gardens; rice farming in Asia; the life of a farmer; growing food at school
+B1-T26 Community: neighbourhood friendships; community centres; older people today; young people and free time; local heroes
+B1-T27 Public Services: free public transport; speed limits; local councils; public hospitals; smoking bans
+B1-T28 Natural Events: typhoons; how volcanoes work; earthquake safety; deserts of the world; how mountains form
+B1-T29 Science in Daily Life: everyday chemistry; the microscope; women in science; science on TV; how weather forecasts work
+B1-T30 Values: why people volunteer; white lies; kindness to animals; giving to charity; rules and freedom
+
+===== B2 (IELTS 5.5–6.5) =====
+B2-T01 Urbanisation: megacities; green roofs; informal settlements; urban regeneration; moving from villages to cities
+B2-T02 Climate Change: climate change and farming; carbon footprints; extreme heat; rising sea levels; climate change and tourism
+B2-T03 Forests and Land: deforestation; desertification; protecting wetlands; reforestation projects; palm oil
+B2-T04 Renewable Energy: solar power; wind energy; hydroelectric dams; biofuels; nuclear power
+B2-T05 Modern Education: online learning; massive online courses; homeschooling; bilingual education; university fees
+B2-T06 The Workplace: workplace diversity; stress in the workplace; job satisfaction; the four-day week; the gender pay gap
+B2-T07 Advertising: advertising aimed at children; influencer marketing; product placement; media and body image; social media and the news
+B2-T08 Consumer Culture: fast fashion; the psychology of sales; ethical shopping; cashless payments; the rise of consumer culture
+B2-T09 Wildlife Conservation: endangered species; invasive species; poaching; animals in entertainment; national parks
+B2-T10 Public Health: public health campaigns; vaccines and immunity; mental health at work; ageing and exercise; traditional medicine
+B2-T11 Food Systems: food waste; plant-based meat; food labelling; obesity in children; food security
+B2-T12 Farming Technology: genetically modified crops; vertical farming; pesticides; factory farming; irrigation systems
+B2-T13 Transport Solutions: electric vehicles; solutions to traffic congestion; high-speed rail; self-driving cars; road safety
+B2-T14 Tourism Impact: overtourism; ecotourism; voluntourism; protecting heritage sites; the history of package holidays
+B2-T15 World-changing Inventions: the printing press; the telephone; refrigeration; the history of the internet; the steam engine
+B2-T16 The Industrial Revolution: factories and workers; the rise of railways; cotton mills; cities in the industrial age; the end of hand-made goods
+B2-T17 Digital Technology: artificial intelligence in daily life; cybersecurity; 3D printing; digital addiction; the internet of things
+B2-T18 Space Exploration: space tourism; Mars exploration; space junk; the space race; life on other planets
+B2-T19 Oceans: coral reefs; overfishing; ocean currents; desalination; water purification technology
+B2-T20 Natural Hazards: tsunamis; early warning systems; wildfires; landslides; droughts
+B2-T21 Population Change: ageing populations; falling birth rates; social mobility; gender equality; the role of charities
+B2-T22 Government and Society: emergency services; taxation; compulsory voting; state vs private schools; surveillance cameras
+B2-T23 Sport and Society: the history of the Olympic Games; sport and national identity; technology in sport; doping in sport; the growth of women's sport
+B2-T24 Arts and Culture: public funding for the arts; music and memory; the history of photography; digital art; art therapy
+B2-T25 Language Change: endangered languages; how children learn to read; the history of English; slang and language change; communication across cultures
+B2-T26 Everyday Psychology: happiness and money; introverts and extroverts; memory and ageing; optimism; risk-taking
+B2-T27 The Modern Economy: the sharing economy; cryptocurrency; microfinance; inflation; the minimum wage
+B2-T28 Science Breakthroughs: the scientific method; stem cells; the discovery of DNA; nanotechnology; scientific collaboration
+B2-T29 Everyday Ethics: animal testing; privacy online; fair trade; whistleblowing; moral dilemmas in medicine
+B2-T30 Cultural Change: preserving traditions; cultural globalisation; multiculturalism; food and cultural identity; festivals and the economy
+
+===== C1 (IELTS 7.0–8.0) =====
+C1-T01 Behavioural Economics: loss aversion; choice overload; mental accounting; default options; the psychology of pricing
+C1-T02 Memory and Learning: the testing effect; spaced repetition; sleep and memory; false memories; motivation in learning
+C1-T03 Child Development: how children acquire language; play and learning; research on early childhood education; moral development in children; screen time and young children
+C1-T04 Neuroscience: neuroplasticity; the teenage brain; bilingualism and the brain; music and the brain; brain imaging
+C1-T05 Sleep Science: circadian rhythms; shift work and health; why we dream; sleep across cultures; the science of napping
+C1-T06 Archaeology: archaeology of ancient cities; underwater archaeology; dating ancient objects; lost civilisations; ancient trade routes
+C1-T07 Linguistics: reviving endangered languages; accents and identity; sign language as a full language; machine translation; the evolution of writing systems
+C1-T08 Globalisation: globalisation and local economies; trade and tariffs; global supply chains; multinational companies; outsourcing
+C1-T09 Marine Science: life in the deep sea; ocean acidification; marine protected areas; research on microplastics; whale communication
+C1-T10 Animal Cognition: animal intelligence; tool use in animals; why animals play; bird migration; animal emotions
+C1-T11 The Future of Work: the gig economy; automation and jobs; burnout; theories of workplace motivation; the history of the working week
+C1-T12 Medical Research: the placebo effect; antibiotic resistance; personalised medicine; pandemics in history; how clinical trials work
+C1-T13 Nutrition Science: the gut microbiome; food deserts in cities; controversies in nutrition science; the science of fermentation; the psychology of taste
+C1-T14 Mapping the World: the history of map-making; satellite mapping; the history of exploration; navigation before GPS; mapping the ocean floor
+C1-T15 Earth Science: volcanic eruptions and climate; plate tectonics; predicting earthquakes; disaster recovery; geothermal energy
+C1-T16 Ecosystems: the decline of insects; pollinators and crops; rewilding; biodiversity loss; keystone species
+C1-T17 Urban Science: urban heat islands; walkable cities; urban loneliness; cities and biodiversity; the history of urban planning
+C1-T18 Decision Making: decision-making under uncertainty; cognitive biases; crowd behaviour; emotional intelligence; nature and nurture
+C1-T19 Happiness Research: measuring happiness; gratitude research; the hedonic treadmill; social connection and health; happiness across cultures
+C1-T20 Time and Calendars: the history of timekeeping; the history of calendars; atomic clocks; time zones; how cultures see time
+C1-T21 Climate Science: melting glaciers; how climate models work; climate and extreme weather; carbon capture; what ice cores tell us
+C1-T22 Persuasion and Media: echo chambers; the psychology of persuasion; research on misinformation; media ownership; public service broadcasting
+C1-T23 Art and Creativity: art forgery; the economics of the art market; returning cultural treasures; research on creativity; museums in the digital age
+C1-T24 How Science Works: citizen science; peer review; serendipity in discovery; big data in science; new materials science
+C1-T25 Energy Futures: energy storage and batteries; smart grids; fusion energy research; the economics of energy subsidies; the history of coal
+C1-T26 Agricultural Science: precision agriculture; soil health; the Green Revolution; lab-grown meat; drought-resistant crops
+C1-T27 Astronomy: exoplanets; black holes; the history of astronomy; space weather; mining asteroids
+C1-T28 Public Policy: nudge policies; e-government; public-private partnerships; evidence-based policy; regulating big tech
+C1-T29 Moral Psychology: the psychology of moral choices; virtue ethics; utilitarianism; cultural differences in morality; the ethics of genetic testing
+C1-T30 Social Trust: trust in institutions; the demographic transition; inequality and health; civic participation; intergenerational living
+
+===== C2 (IELTS 8.5–9.0) =====
+C2-T01 Philosophy of Science: falsifiability; paradigm shifts; the replication crisis; scientific realism; the demarcation problem
+C2-T02 Consciousness: theories of consciousness; the hard problem of consciousness; animal consciousness; machine consciousness; the unity of experience
+C2-T03 Free Will: free will and neuroscience; determinism; moral responsibility; compatibilism; the illusion of choice
+C2-T04 Evolutionary Thought: debates in evolutionary psychology; convergent evolution; gradual vs sudden evolutionary change; the evolution of cooperation; cultural evolution
+C2-T05 Game Theory: game theory and cooperation; the prisoner's dilemma; the tragedy of the commons; evolutionary game theory; trust games
+C2-T06 Ethics of Technology: the ethics of AI decision-making; human enhancement; surveillance capitalism; the singularity debate; technological determinism
+C2-T07 Bioethics: the ethics of gene editing; the de-extinction debate; defining health and disease; the future of human longevity; the medicalisation of everyday life
+C2-T08 Language and Mind: theories of the origin of language; linguistic relativity; the universal grammar debate; the philosophy of meaning; language and power
+C2-T09 Anthropology: the anthropology of gift exchange; ritual and myth; invented traditions; cultural relativism; hybrid cultures in a global world
+C2-T10 History of Ideas: the Enlightenment and its legacy; the philosophy of history; the great divergence debate; collective memory; technology and historical change
+C2-T11 Economic Theory: theories of economic inequality; measuring wellbeing beyond GDP; the limits of rational choice; the ethics of markets; degrowth economics
+C2-T12 Physics and Reality: the nature of time; the dark matter debate; the origin of the universe; the Fermi paradox; quantum uncertainty explained
+C2-T13 Deep History of Earth: hypotheses on the origin of life; the origin of water on Earth; mass extinctions; deep time in geology; the thermodynamics of life
+C2-T14 Mathematics and Logic: the philosophy of mathematics; the concept of infinity; mathematical beauty; the history of zero; paradoxes in logic
+C2-T15 Political Philosophy: theories of democracy; the social contract; the limits of state power; the technocracy debate; global governance
+C2-T16 Theories of Justice: justice as fairness; moral relativism; duties to future generations; population ethics; the meritocracy debate
+C2-T17 The Self: the nature of personal identity; the extended mind thesis; theories of intelligence; the science of emotions; the self in different cultures
+C2-T18 Aesthetics: what counts as art; beauty in philosophy; authenticity in art; art and censorship; the origins of music
+C2-T19 Media and Truth: the economics of attention; propaganda and democracy; media and the construction of reality; free speech online; truth in journalism
+C2-T20 Environmental Philosophy: the ethics of geoengineering; climate justice; the Anthropocene debate; discounting the future; the rights of nature
+C2-T21 Animal Ethics: the philosophy of animal rights; the ethics of keeping animals in zoos; the ethics of eating meat; animals in research ethics; the value of species
+C2-T22 Urban Theory: the right to the city; the 15-minute city debate; cities as complex systems; shrinking cities; the city in modern thought
+C2-T23 Work and Leisure: the meaning of work; universal basic income; post-work society; the sociology of professions; the ethics of leisure
+C2-T24 Critiques of Consumerism: consumerism and identity; the critique of materialism; the ethics of advertising desire; the sociology of luxury; status competition
+C2-T25 Food and Civilisation: food sovereignty; the anthropology of shared meals; the evolution of human cooking; nutrition policy and evidence; the Malthusian debate
+C2-T26 Origins of Farming: the origins of agriculture; domestication and co-evolution; food systems and planetary boundaries; agricultural trade policy; land and human settlement
+C2-T27 Sport and Philosophy: sport and nationalism; the philosophy of fair play; genetics and athletic ability; the commodification of sport; play in human evolution
+C2-T28 Mobility Theory: the political economy of the car; induced demand theory; mobility and modernity; transport and social exclusion; the ethics of autonomous vehicles
+C2-T29 Social Theory: theories of social class; social capital theory; the welfare state; the network society; individualism and collectivism
+C2-T30 Risk and Uncertainty: risk perception; the precautionary principle; black swan events; trust in expert knowledge; forecasting the future

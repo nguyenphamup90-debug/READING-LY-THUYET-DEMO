@@ -1,0 +1,44 @@
+/* InterGreat brand styles for the IELTS Reading lesson modal ('Hướng dẫn làm bài') – light version.
+   Wrap the rendered theoryMarkdown in <div class="lesson">…</div>.
+   Fonts: Nunito Sans (headings, bold) and Quicksand (body) from Google Fonts.
+   Brand colours: #4ABEA7 cyan · #294563 navy · #F3CB29 yellow · #FFA3CD pink · #63636B / #908F9C greys · #F5F5F5 / #D1D3D5 light greys.
+   Callouts: run tagCallouts() (bottom of file) after rendering the markdown. */
+.lesson{font:16px/1.7 Quicksand,system-ui,sans-serif;font-weight:500;color:#4F4D59}
+.lesson h2{font:700 20px/1.3 'Nunito Sans',sans-serif;color:#294563;margin:36px 0 12px;padding-bottom:8px;border-bottom:1px solid #D1D3D5}
+.lesson h2::before{content:'';display:inline-block;width:6px;height:18px;border-radius:3px;background:#4ABEA7;margin-right:10px;vertical-align:-2px}
+.lesson h2:first-child{margin-top:0}
+.lesson h3{font:700 17px/1.35 'Nunito Sans',sans-serif;color:#1D1E21;margin:22px 0 8px}
+.lesson p{margin:0 0 12px}
+.lesson strong{font-family:'Nunito Sans',sans-serif;font-weight:700;color:#294563}
+.lesson em{font-style:italic;color:#1D1E21}
+.lesson ul{margin:0 0 14px;padding-left:22px}
+.lesson ul>li{margin:6px 0}
+.lesson ul>li::marker{color:#4ABEA7}
+.lesson ol{list-style:none;counter-reset:s;padding:0;margin:0 0 14px}
+.lesson ol>li{counter-increment:s;position:relative;padding-left:34px;margin:10px 0}
+.lesson ol>li::before{content:counter(s);position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:#EAF7F4;color:#2E8F7C;font:700 12px/22px 'Nunito Sans',sans-serif;text-align:center}
+.lesson blockquote{margin:14px 0;padding:10px 14px;border-left:3px solid #D1D3D5;border-radius:0 10px 10px 0;background:#FAFAFA;color:#4F4D59}
+.lesson blockquote p{margin:0}
+.lesson blockquote.ghi-nho{border-color:#F3CB29;background:#FFFCF0}
+.lesson blockquote.meo{border-color:#4ABEA7;background:#F4FBF9}
+.lesson blockquote.bay{border-color:#FFA3CD;background:#FFF7FB}
+.lesson blockquote.vi-du{border-color:#294563;background:#F5F8FB}
+.lesson blockquote.ghi-nho strong:first-child{color:#9A7A00}
+.lesson blockquote.meo strong:first-child{color:#2E8F7C}
+.lesson blockquote.bay strong:first-child{color:#C2477F}
+.lesson table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:14.5px}
+.lesson th{background:#F4FBF9;color:#294563;font:700 13px 'Nunito Sans',sans-serif;text-align:left;padding:8px 10px;border-bottom:2px solid #4ABEA7}
+.lesson td{padding:8px 10px;border-bottom:1px solid #EDEEEF;vertical-align:top}
+.lesson td:nth-child(2){color:#908F9C;white-space:nowrap}
+.lesson td:nth-child(3){font:600 12.5px 'Nunito Sans',sans-serif;color:#2E8F7C;white-space:nowrap}
+@media(max-width:600px){.lesson table{display:block;overflow-x:auto}}
+
+/* JS helper (paste in the app):
+function tagCallouts(root){
+  const map={'Ghi nhớ:':'ghi-nho','Mẹo:':'meo','Bẫy:':'bay','Ví dụ:':'vi-du'};
+  root.querySelectorAll('blockquote').forEach(q=>{
+    const label=q.querySelector('strong')?.textContent.trim();
+    if(map[label])q.classList.add(map[label]);
+  });
+}
+*/
